@@ -5,8 +5,7 @@
   "SGL": 0
  },
  "fails": {
-  "Agences 19": 2,
-  "Ernest et Associes": 1,
+  "Ernest et Associes": 2,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -363,6 +362,7 @@
    "https://www.orpi.com/annonce-location-appartement-t1-les-lilas-93260-181f26d6-5360-4e1e-b39b-4491b8bfdd8a",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-11-75011-1aafdef3-a765-4305-ae46-dd37bccbbf10",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-15-75015-ae367070-e9a2-48d1-bb60-3a2a6db56900",
+   "https://www.orpi.com/annonce-location-appartement-t1-paris-18-75018-7d28dea7-2366-4180-a23a-1c0c8e96dcc7",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-aae45965-2194-4b4c-9745-38a7aa03d6db",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-7-75007-fc6aa46a-689a-475e-b328-531e75f43b0d",
    "https://www.orpi.com/annonce-location-appartement-t2-la-courneuve-93120-4b30afc9-e800-4eee-a3d8-8d8e3e090454",
