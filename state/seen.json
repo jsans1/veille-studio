@@ -5,10 +5,9 @@
   "SGL": 0
  },
  "fails": {
-  "Agence La Garenne": 1,
-  "Figaro Immobilier": 3,
-  "Generation Immo": 1,
-  "IBI Immobilier": 1
+  "Ernest et Associes": 1,
+  "FA2I": 1,
+  "Figaro Immobilier": 3
  },
  "seen": {
   "AVL Immobilier": [
@@ -212,7 +211,8 @@
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-242141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-1122L",
-   "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-2116L"
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-2116L",
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-3131L"
   ],
   "Inli Clichy": [
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-212925",
@@ -221,6 +221,7 @@
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277661",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277676",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277684",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-327666",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-349125",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-386080"
   ],
@@ -244,12 +245,15 @@
   "Inli Paris": [
    "https://www.inli.fr/location-appartement-paris-18eme-75018/441-3122-9835",
    "https://www.inli.fr/location-appartement-paris-75010/441-2425-3298",
+   "https://www.inli.fr/location-appartement-paris-75010/441-4283-562",
    "https://www.inli.fr/location-appartement-paris-75011/PRV-251729",
    "https://www.inli.fr/location-appartement-paris-75011/PRV-252778",
+   "https://www.inli.fr/location-appartement-paris-75012/PRV-217367",
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217514",
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217541",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-217798",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-314458",
+   "https://www.inli.fr/location-appartement-paris-75017/441-1662-3370",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-211011",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-252252",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-379602",
@@ -277,8 +281,12 @@
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1301L"
   ],
   "Inli Villejuif": [
+   "https://www.inli.fr/location-appartement-villejuif-94800/441-20021-1002",
+   "https://www.inli.fr/location-appartement-villejuif-94800/441-20021-1008",
+   "https://www.inli.fr/location-appartement-villejuif-94800/441-20021-1055",
    "https://www.inli.fr/location-appartement-villejuif-94800/441-4053-507",
    "https://www.inli.fr/location-appartement-villejuif-94800/441-4073-4026",
+   "https://www.inli.fr/location-appartement-villejuif-94800/441-4429-4195",
    "https://www.inli.fr/location-appartement-villejuif-94800/654-20081-10006",
    "https://www.inli.fr/location-appartement-villejuif-94800/654-20081-10025",
    "https://www.inli.fr/location-appartement-villejuif-94800/PRV-309564",
@@ -307,7 +315,8 @@
    "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-2-pieces-17960576",
    "https://www.laforet.com/agence-immobiliere/paris17guymoquet/louer/paris-17/appartement-2-pieces-21495275",
    "https://www.laforet.com/agence-immobiliere/paris17levis/louer/paris-17/appartement-2-pieces-16884984",
-   "https://www.laforet.com/agence-immobiliere/paris17levis/louer/paris-17/appartement-2-pieces-53039043"
+   "https://www.laforet.com/agence-immobiliere/paris17levis/louer/paris-17/appartement-2-pieces-53039043",
+   "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/paris-17/appartement-1-piece-53048018"
   ],
   "Laforet Paris 18": [
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-52992294",
