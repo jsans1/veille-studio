@@ -5,7 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -125,6 +124,7 @@
    "https://www.bienici.com/annonce/location/villejuif/appartement/1piece/hektor-immoscope-520"
   ],
   "CDC Habitat 92": [
+   "https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/hauts-de-seine/boulogne-billancourt/43799",
    "https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/paris/paris/648916",
    "https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/paris/paris/754003",
    "https://www.cdc-habitat.fr/annonces-immobilieres/location/ile-de-france/paris/paris/816940"
@@ -432,7 +432,11 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1298080099A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298080133A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298080323A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1298091002A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298091002A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298094588A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298094600A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298094632A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298094652A1KILHAP000"
   ],
   "Procivis": [],
   "Real 31 Clichy": [],
