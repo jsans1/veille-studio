@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -51,6 +52,7 @@
   ],
   "Bienici Aubervilliers": [
    "https://www.bienici.com/annonce/location/aubervilliers/appartement/1piece/ag755239-352352181",
+   "https://www.bienici.com/annonce/location/aubervilliers/appartement/1piece/immo-facile-61793624",
    "https://www.bienici.com/annonce/location/aubervilliers/appartement/1piece/ladresse-1-adresse-12319113",
    "https://www.bienici.com/annonce/location/aubervilliers/appartement/1piece/nestenn-1-99939775089",
    "https://www.bienici.com/annonce/location/aubervilliers/appartement/2pieces/ag313862-562273673",
@@ -76,6 +78,7 @@
   ],
   "Bienici Paris 10": [],
   "Bienici Paris 17": [
+   "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag313862-563842148",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag750940-561575675",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag752969-559555244",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag756576-562293728",
