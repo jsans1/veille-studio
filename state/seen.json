@@ -5,6 +5,9 @@
   "SGL": 0
  },
  "fails": {
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -206,6 +209,7 @@
    "https://www.inli.fr/location-appartement-asnieres-sur-seine-92600/PRV-274703",
    "https://www.inli.fr/location-appartement-asnieres-sur-seine-92600/PRV-312403",
    "https://www.inli.fr/location-appartement-asnieres-sur-seine-92600/PRV-321730",
+   "https://www.inli.fr/location-appartement-asnieres-sur-seine-92600/PRV-321736",
    "https://www.inli.fr/location-appartement-asnieres-sur-seine-92600/PRV-354239"
   ],
   "Inli Aubervilliers": [
@@ -438,7 +442,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1298094588A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298094600A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298094632A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1298094652A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298094652A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298100906A1KILHAP000"
   ],
   "Procivis": [],
   "Real 31 Clichy": [],
