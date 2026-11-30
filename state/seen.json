@@ -5,9 +5,9 @@
   "SGL": 0
  },
  "fails": {
-  "CDC Habitat 92": 1,
-  "CDC Habitat 93": 1,
-  "Ernest et Associes": 1,
+  "CDC Habitat 92": 2,
+  "CDC Habitat 93": 2,
+  "Ernest et Associes": 2,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -217,6 +217,7 @@
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-241959",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-242141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385141",
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385152",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-1122L",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-2116L",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-3131L"
@@ -228,6 +229,7 @@
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277661",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277676",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277684",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-277693",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-327666",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-349125",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-386080"
