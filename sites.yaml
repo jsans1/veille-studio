@@ -122,8 +122,9 @@ sites:
 - name: AVL Immobilier
   url: https://www.avl-immobilier.com/annonces/transaction/Location.html
   mode: http
-  pattern: /fiches/
+  pattern: /fiches/3-32-
   exclude: (parking|box|bureau|local)
+  max_price: 850
 - name: Agences 19
   url: https://agences19.fr/nos-annonces/?_bien_mandat=Location
   pattern: /bien/
