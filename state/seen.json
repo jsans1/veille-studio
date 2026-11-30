@@ -5,8 +5,8 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 2,
-  "Figaro Immobilier": 3
+  "Figaro Immobilier": 3,
+  "Immotop": 1
  },
  "seen": {
   "AVL Immobilier": [
@@ -326,6 +326,7 @@
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-52992294",
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-53019049",
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-53047834",
+   "https://www.laforet.com/agence-immobiliere/paris18julesjoffrin/louer/paris-18/appartement-2-pieces-22566816",
    "https://www.laforet.com/agence-immobiliere/paris18julesjoffrin/louer/paris-18/appartement-2-pieces-53032076",
    "https://www.laforet.com/agence-immobiliere/paris18marxdormoy/louer/paris-18/appartement-1-piece-53030814",
    "https://www.laforet.com/agence-immobiliere/paris18marxdormoy/louer/paris-18/appartement-2-pieces-21631214",
