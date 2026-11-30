@@ -5,6 +5,9 @@
   "SGL": 0
  },
  "fails": {
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -411,7 +414,11 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1298025602A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298049653A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298049833A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1298060211A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298060211A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298080027A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298080099A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298080133A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298080323A1KILHAP000"
   ],
   "Procivis": [],
   "Real 31 Clichy": [],
