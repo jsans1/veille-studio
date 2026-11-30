@@ -5,8 +5,10 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
-  "Figaro Immobilier": 3
+  "Agence La Garenne": 1,
+  "Figaro Immobilier": 3,
+  "Generation Immo": 1,
+  "IBI Immobilier": 1
  },
  "seen": {
   "AVL Immobilier": [
@@ -89,6 +91,7 @@
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/apimo-87632153",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/guy-hoquet-immo-facile-6102760",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/guy-hoquet-immo-facile-7832575",
+   "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/hektor-agencesector-2257",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/immo-facile-34107431",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/5pieces/ag754025-562938464"
   ],
