@@ -5,9 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "CDC Habitat 92": 1,
-  "CDC Habitat 93": 1,
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -234,6 +231,7 @@
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-241959",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-242141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-326320",
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-332510",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385140",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385152",
@@ -256,6 +254,7 @@
   "Inli Gennevilliers": [
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-278384",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328151",
+   "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328276",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328286",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328290",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328296",
@@ -283,6 +282,7 @@
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217541",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-217798",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-314458",
+   "https://www.inli.fr/location-appartement-paris-75013/PRV-341452",
    "https://www.inli.fr/location-appartement-paris-75017/441-1662-3370",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-211011",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-252252",
