@@ -200,6 +200,7 @@ sites:
   pattern: /trouver_logement/detail/|/detail/
 - name: IBI Immobilier
   url: https://www.ibi-immobilier.fr/location/1
+  mode: http
   exclude: ^/location/\d+$
 - name: FA2I
   url: https://www.fa2i.fr/catalog/advanced_search_result.php?action=update_search&search_id=&C_28_search=EGAL&C_28_type=UNIQUE&C_28=Location&C_28_tmp=Location&C_65_search=CONTIENT&C_65_type=TEXT&C_65=&C_27_search=EGAL&C_27_type=TEXT&C_27=1&C_27_tmp=1&C_34_MIN=22&C_34_search=COMPRIS&C_34_type=NUMBER&C_31_MAX=850&C_31_search=COMPRIS&C_31_type=NUMBER&keywords=&C_34_MAX=&C_31_MIN=&C_33_search=COMPRIS&C_33_type=NUMBER&C_33_MIN=&C_38_search=COMPRIS&C_38_type=NUMBER&C_38_MIN=
