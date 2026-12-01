@@ -5,8 +5,10 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
-  "Figaro Immobilier": 3
+  "Agence La Garenne": 1,
+  "Figaro Immobilier": 3,
+  "Generation Immo": 1,
+  "IBI Immobilier": 1
  },
  "seen": {
   "AVL Immobilier": [
@@ -163,7 +165,8 @@
    "https://www.century21.fr/trouver_logement/detail/17146967240",
    "https://www.century21.fr/trouver_logement/detail/17147859486",
    "https://www.century21.fr/trouver_logement/detail/17152324015",
-   "https://www.century21.fr/trouver_logement/detail/17158670257"
+   "https://www.century21.fr/trouver_logement/detail/17158670257",
+   "https://www.century21.fr/trouver_logement/detail/17183988717"
   ],
   "Century 21 Ami Asnieres": [
    "https://www.century21lamiimmobilier.com/trouver_logement/detail/15847625646",
@@ -245,6 +248,7 @@
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-278384",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328151",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328286",
+   "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328290",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-328296",
    "https://www.inli.fr/location-appartement-gennevilliers-92230/PRV-382368"
   ],
@@ -254,6 +258,7 @@
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-058703",
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-058757",
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-058818",
+   "https://www.inli.fr/location-appartement-pantin-93500/PRV-271533",
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-271594",
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-271752",
    "https://www.inli.fr/location-appartement-pantin-93500/PRV-309418"
@@ -273,6 +278,8 @@
    "https://www.inli.fr/location-appartement-paris-75018/PRV-211011",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-252252",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-379602",
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-060605",
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-060673",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-060720",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-276284",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-331564",
@@ -288,7 +295,11 @@
    "https://www.inli.fr/location-appartement-paris-75020/PRV-251653",
    "https://www.inli.fr/location-appartement-paris-75020/PRV-327417"
   ],
-  "Inli Saint-Denis": [],
+  "Inli Saint-Denis": [
+   "https://www.inli.fr/location-appartement-st-denis-93200/PRV-332020",
+   "https://www.inli.fr/location-appartement-st-denis-93200/PRV-332030",
+   "https://www.inli.fr/location-appartement-st-denis-93200/PRV-332038"
+  ],
   "Inli Saint-Ouen": [
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1113L",
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1131L",
@@ -305,6 +316,7 @@
    "https://www.inli.fr/location-appartement-villejuif-94800/441-4429-4195",
    "https://www.inli.fr/location-appartement-villejuif-94800/654-20081-10006",
    "https://www.inli.fr/location-appartement-villejuif-94800/654-20081-10025",
+   "https://www.inli.fr/location-appartement-villejuif-94800/PRV-309557",
    "https://www.inli.fr/location-appartement-villejuif-94800/PRV-309564",
    "https://www.inli.fr/location-appartement-villejuif-94800/PRV-309574"
   ],
@@ -338,6 +350,7 @@
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-52992294",
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-53019049",
    "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-53047834",
+   "https://www.laforet.com/agence-immobiliere/paris18clignancourt/louer/paris-18/appartement-2-pieces-53048343",
    "https://www.laforet.com/agence-immobiliere/paris18julesjoffrin/louer/paris-18/appartement-2-pieces-22566816",
    "https://www.laforet.com/agence-immobiliere/paris18julesjoffrin/louer/paris-18/appartement-2-pieces-53032076",
    "https://www.laforet.com/agence-immobiliere/paris18marxdormoy/louer/paris-18/appartement-1-piece-53030814",
