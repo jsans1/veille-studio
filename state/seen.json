@@ -5,6 +5,9 @@
   "SGL": 0
  },
  "fails": {
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -79,6 +82,7 @@
   "Bienici Paris 17": [
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag313862-563842148",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag750940-561575675",
+   "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag752352-563948489",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag752969-559555244",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag756576-562293728",
    "https://www.bienici.com/annonce/location/paris-17e/appartement/1piece/ag757139-562954229",
@@ -101,7 +105,9 @@
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/laforet-immo-facile-52736596",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/mgc-ancien-SNI_0000_264867"
   ],
-  "Bienici Paris 9": [],
+  "Bienici Paris 9": [
+   "https://www.bienici.com/annonce/location/paris-9e/appartement/1piece/ag314546-563931104"
+  ],
   "Bienici Saint-Denis": [
    "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/ag752352-560551229",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/ag754025-547724330",
