@@ -5,10 +5,7 @@
   "SGL": 0
  },
  "fails": {
-  "Agence La Garenne": 1,
-  "Figaro Immobilier": 3,
-  "Generation Immo": 1,
-  "IBI Immobilier": 1
+  "Figaro Immobilier": 3
  },
  "seen": {
   "AVL Immobilier": [
@@ -110,6 +107,9 @@
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/mgc-ancien-SNI_0000_264867"
   ],
   "Bienici Paris 9": [
+   "https://www.bienici.com/annonce/location/clichy/appartement/3pieces/guy-hoquet-immo-facile-6417691",
+   "https://www.bienici.com/annonce/location/clichy/appartement/4pieces/nockee-prop_ad_032wYCRh0iSNh7GOHyRQH2",
+   "https://www.bienici.com/annonce/location/paris-6e/appartement/1piece/ag313862-563957480",
    "https://www.bienici.com/annonce/location/paris-9e/appartement/1piece/ag314546-563931104"
   ],
   "Bienici Saint-Denis": [
@@ -226,6 +226,8 @@
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-241907",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-241959",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-242141",
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-326320",
+   "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385140",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385141",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/PRV-385152",
    "https://www.inli.fr/location-appartement-aubervilliers-93300/x3F-0918-1122L",
