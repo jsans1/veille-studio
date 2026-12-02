@@ -5,18 +5,10 @@
   "SGL": 0
  },
  "fails": {
-  "Figaro Immobilier": 3,
-  "Guy Hoquet Asnieres": 1,
-  "Guy Hoquet Aubervilliers": 1,
-  "Guy Hoquet Clichy": 1,
-  "Guy Hoquet Gennevilliers": 1,
-  "Guy Hoquet Kremlin-Bicetre": 1,
-  "Guy Hoquet Pantin": 1,
-  "Guy Hoquet Paris": 1,
-  "Guy Hoquet Saint-Denis": 1,
-  "Guy Hoquet Saint-Ouen": 1,
-  "Guy Hoquet Villejuif": 1,
-  "Sabimmo": 1
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
+  "Ernest et Associes": 1,
+  "Figaro Immobilier": 3
  },
  "seen": {
   "AVL Immobilier": [
@@ -244,6 +236,51 @@
    "https://www.guy-hoquet.com/location/appartement-1-piece-paris-75018-1913790",
    "https://www.guy-hoquet.com/location/appartement-1-piece-saint-denis-93200-1255942",
    "https://www.guy-hoquet.com/location/appartement-3-pieces-clichy-92110-1538733"
+  ],
+  "Guy Hoquet Asnieres": [],
+  "Guy Hoquet Aubervilliers": [
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-2-pieces-aubervilliers-93300-GT0659-742",
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-2-pieces-aubervilliers-93300-GT0659-774",
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-4-pieces-aubervilliers-93300-GT0659-726",
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-4-pieces-aubervilliers-93300-GT0659-736",
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-5-pieces-aubervilliers-93300-GT0659-739"
+  ],
+  "Guy Hoquet Clichy": [
+   "https://www.guy-hoquet.com/agence/clichy/location/appartement-3-pieces-clichy-92110-GT1105-088"
+  ],
+  "Guy Hoquet Gennevilliers": [
+   "https://www.guy-hoquet.com/agence/asnieres/location/appartement-1-pieces-courbevoie-92400-GT0015-634",
+   "https://www.guy-hoquet.com/agence/asnieres/location/appartement-2-pieces-bois-colombes-92270-GT0015-298000223",
+   "https://www.guy-hoquet.com/agence/bois-colombes/location/appartement-2-pieces-bois-colombes-92270-GT0038-2087",
+   "https://www.guy-hoquet.com/agence/clichy/location/appartement-3-pieces-clichy-92110-GT1105-088",
+   "https://www.guy-hoquet.com/agence/courbevoie/location/appartement-1-pieces-courbevoie-92400-GT0100-1182",
+   "https://www.guy-hoquet.com/agence/paris-11-charonne-faidherbe/location/appartement-2-pieces-levallois-perret-92300-GT0966-285",
+   "https://www.guy-hoquet.com/agence/paris-12-daumesnil-bizot/location/appartement-2-pieces-neuilly-sur-seine-92200-GT0862-2344",
+   "https://www.guy-hoquet.com/agence/paris-17-cardinet/location/appartement-1-pieces-courbevoie-92400-GT1180-88912"
+  ],
+  "Guy Hoquet Kremlin-Bicetre": [
+   "https://www.guy-hoquet.com/agence/villejuif/location/appartement-2-pieces-le-kremlin-bicetre-94270-GT0418-V8"
+  ],
+  "Guy Hoquet Pantin": [
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-5-pieces-pantin-93500-GT0659-649"
+  ],
+  "Guy Hoquet Paris": [
+   "https://www.guy-hoquet.com/agence/courbevoie/location/appartement-2-pieces-paris-75017-GT0100-1332",
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2693",
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2697",
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-3-pieces-paris-75009-GT0305-M2694"
+  ],
+  "Guy Hoquet Saint-Denis": [
+   "https://www.guy-hoquet.com/agence/saint-denis/location/appartement-1-pieces-saint-denis-93200-GT0347-4032",
+   "https://www.guy-hoquet.com/agence/saint-denis/location/appartement-2-pieces-saint-denis-93200-GT0347-4271",
+   "https://www.guy-hoquet.com/agence/saint-denis/location/appartement-3-pieces-saint-denis-93200-GT0347-2506"
+  ],
+  "Guy Hoquet Saint-Ouen": [],
+  "Guy Hoquet Villejuif": [
+   "https://www.guy-hoquet.com/agence/villejuif/location/appartement-2-pieces-villejuif-94800-GT0418-CAR",
+   "https://www.guy-hoquet.com/agence/villejuif/location/appartement-3-pieces-villejuif-94800-GT0418-948",
+   "https://www.guy-hoquet.com/agence/villejuif/location/appartement-3-pieces-villejuif-94800-GT0418-SON"
   ],
   "IBI Immobilier": [
    "https://www.ibi-immobilier.fr/location/1-st-denis/appartement/3454-appartement-t2-42-78-m-saint-denis",
