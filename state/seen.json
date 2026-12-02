@@ -5,17 +5,7 @@
   "SGL": 0
  },
  "fails": {
-  "CDC Habitat 92": 1,
-  "CDC Habitat 93": 1,
-  "Ernest et Associes": 1,
-  "Figaro Immobilier": 3,
-  "Laforet Asnieres": 1,
-  "Laforet Clichy": 1,
-  "Laforet Gennevilliers": 1,
-  "Laforet Paris 17": 1,
-  "Laforet Paris 18": 1,
-  "Laforet Saint-Denis": 1,
-  "Laforet Saint-Ouen": 1
+  "Figaro Immobilier": 3
  },
  "seen": {
   "AVL Immobilier": [
@@ -195,6 +185,7 @@
    "https://www.century21-wilson-st-ouen.com/trouver_logement/detail/15665372289"
   ],
   "Clichy Immobilier": [
+   "https://www.clichyimmobilier.fr/location/appartement-1-piece-clichy-92110,LA2180",
    "https://www.clichyimmobilier.fr/location/appartement-studio-1-piece-levallois-perret-92300,LA2172"
   ],
   "ERA": [
