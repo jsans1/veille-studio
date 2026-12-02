@@ -8,47 +8,29 @@
 
 sites:
 - name: Bienici Saint-Ouen
-  url: https://www.bienici.com/recherche/location/saint-ouen-sur-seine-93400/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/saint-ouen-sur-seine-93400/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Clichy
-  url: https://www.bienici.com/recherche/location/clichy-92110/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Saint-Denis
-  url: https://www.bienici.com/recherche/location/saint-denis-93200/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Aubervilliers
-  url: https://www.bienici.com/recherche/location/aubervilliers-93300/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Pantin
-  url: https://www.bienici.com/recherche/location/pantin-93500/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/clichy-92110/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Paris 17
-  url: https://www.bienici.com/recherche/location/paris-17e-75017/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/paris-17e-75017/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Paris 18
-  url: https://www.bienici.com/recherche/location/paris-18e-75018/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/paris-18e-75018/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Paris 10
-  url: https://www.bienici.com/recherche/location/paris-10e-75010/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/paris-10e-75010/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Paris 19
-  url: https://www.bienici.com/recherche/location/paris-19e-75019/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/paris-19e-75019/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Bienici Paris 9
-  url: https://www.bienici.com/recherche/location/paris-9e-75009/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Kremlin-Bicetre
-  url: https://www.bienici.com/recherche/location/le-kremlin-bicetre-94270/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Villejuif
-  url: https://www.bienici.com/recherche/location/villejuif-94800/appartement?prix-max=850&surface-min=22&mode=liste
+  url: https://www.bienici.com/recherche/location/paris-9e-75009/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Laforet Saint-Ouen
   url: https://www.laforet.com/ville/location-appartement-saint-ouen-93400
   pattern: /louer/saint-ouen/[^/]*-\d{6,}$
-- name: Laforet Saint-Denis
-  url: https://www.laforet.com/ville/location-appartement-saint-denis-93200
-  pattern: /louer/saint-denis/[^/]*-\d{6,}$
 - name: Laforet Clichy
   url: https://www.laforet.com/ville/location-appartement-clichy-92110
   pattern: /louer/clichy/[^/]*-\d{6,}$
@@ -58,31 +40,11 @@ sites:
 - name: Laforet Paris 18
   url: https://www.laforet.com/ville/location-appartement-paris-75018
   pattern: /louer/paris-18/[^/]*-\d{6,}$
-- name: Bienici Asnieres
-  url: https://www.bienici.com/recherche/location/asnieres-sur-seine-92600/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Laforet Asnieres
-  url: https://www.laforet.com/ville/location-appartement-asnieres-sur-seine-92600
-  pattern: /louer/asnieres-sur-seine/[^/]*-\d{6,}$
-- name: Inli Asnieres
-  url: https://www.inli.fr/locations/offres/asnieres-sur-seine-92600_v:92600/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
-- name: Bienici Gennevilliers
-  url: https://www.bienici.com/recherche/location/gennevilliers-92230/appartement?prix-max=850&surface-min=22&mode=liste
-  pattern: /annonce/location/
-- name: Laforet Gennevilliers
-  url: https://www.laforet.com/ville/location-appartement-gennevilliers-92230
-  pattern: /louer/gennevilliers/[^/]*-\d{6,}$
-- name: Inli Gennevilliers
-  url: https://www.inli.fr/locations/offres/gennevilliers-92230_v:92230/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
 - name: Orpi
-  url: https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&locations%5B0%5D%5Bvalue%5D=paris-metropole&locations%5B0%5D%5Blabel%5D=Paris&locations%5B0%5D%5Blatitude%5D=48.8593&locations%5B0%5D%5Blongitude%5D=2.34694&locations%5B1%5D%5Bvalue%5D=saint-ouen&locations%5B1%5D%5Blabel%5D=Saint-Ouen%20%2893400%29&locations%5B1%5D%5Blatitude%5D=48.9114&locations%5B1%5D%5Blongitude%5D=2.3328&locations%5B2%5D%5Bvalue%5D=aubervilliers&locations%5B2%5D%5Blabel%5D=Aubervilliers%20%2893300%29&locations%5B2%5D%5Blatitude%5D=48.9133&locations%5B2%5D%5Blongitude%5D=2.38885&locations%5B3%5D%5Bvalue%5D=saint-denis-seine-saint-denis-la-plaine-saint-denis&locations%5B3%5D%5Blabel%5D=La%20Plaine%20Saint-Denis%20%2893210%29&locations%5B3%5D%5Blatitude%5D=48.9124&locations%5B3%5D%5Blongitude%5D=2.35774&locations%5B4%5D%5Bvalue%5D=saint-denis-seine-saint-denis-pleyel&locations%5B4%5D%5Blabel%5D=Pleyel%20%2893200%29&locations%5B4%5D%5Blatitude%5D=48.9216&locations%5B4%5D%5Blongitude%5D=2.34287&locations%5B5%5D%5Bvalue%5D=pantin&locations%5B5%5D%5Blabel%5D=Pantin%20%2893500%29&locations%5B5%5D%5Blatitude%5D=48.9009&locations%5B5%5D%5Blongitude%5D=2.40876&locations%5B6%5D%5Bvalue%5D=clichy&locations%5B6%5D%5Blabel%5D=Clichy%20%2892110%29&locations%5B6%5D%5Blatitude%5D=48.9043&locations%5B6%5D%5Blongitude%5D=2.30322&locations%5B7%5D%5Bvalue%5D=asnieres-sur-seine&locations%5B7%5D%5Blabel%5D=Asni%C3%A8res-sur-Seine%20%2892600%29&locations%5B7%5D%5Blatitude%5D=48.9185&locations%5B7%5D%5Blongitude%5D=2.29286&locations%5B8%5D%5Bvalue%5D=gennevilliers&locations%5B8%5D%5Blabel%5D=Gennevilliers%20%2892230%29&locations%5B8%5D%5Blatitude%5D=48.9319&locations%5B8%5D%5Blongitude%5D=2.2877&agency=&minSurface=22&maxPrice=850&sort=date-down&layoutType=list&page=1&recentlySold=false
+  url: https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&locations%5B0%5D%5Bvalue%5D=paris-metropole&locations%5B0%5D%5Blabel%5D=Paris&locations%5B0%5D%5Blatitude%5D=48.8593&locations%5B0%5D%5Blongitude%5D=2.34694&locations%5B1%5D%5Bvalue%5D=saint-ouen&locations%5B1%5D%5Blabel%5D=Saint-Ouen%20%2893400%29&locations%5B1%5D%5Blatitude%5D=48.9114&locations%5B1%5D%5Blongitude%5D=2.3328&locations%5B2%5D%5Bvalue%5D=aubervilliers&locations%5B2%5D%5Blabel%5D=Aubervilliers%20%2893300%29&locations%5B2%5D%5Blatitude%5D=48.9133&locations%5B2%5D%5Blongitude%5D=2.38885&locations%5B3%5D%5Bvalue%5D=saint-denis-seine-saint-denis-la-plaine-saint-denis&locations%5B3%5D%5Blabel%5D=La%20Plaine%20Saint-Denis%20%2893210%29&locations%5B3%5D%5Blatitude%5D=48.9124&locations%5B3%5D%5Blongitude%5D=2.35774&locations%5B4%5D%5Bvalue%5D=saint-denis-seine-saint-denis-pleyel&locations%5B4%5D%5Blabel%5D=Pleyel%20%2893200%29&locations%5B4%5D%5Blatitude%5D=48.9216&locations%5B4%5D%5Blongitude%5D=2.34287&locations%5B5%5D%5Bvalue%5D=pantin&locations%5B5%5D%5Blabel%5D=Pantin%20%2893500%29&locations%5B5%5D%5Blatitude%5D=48.9009&locations%5B5%5D%5Blongitude%5D=2.40876&locations%5B6%5D%5Bvalue%5D=clichy&locations%5B6%5D%5Blabel%5D=Clichy%20%2892110%29&locations%5B6%5D%5Blatitude%5D=48.9043&locations%5B6%5D%5Blongitude%5D=2.30322&locations%5B7%5D%5Bvalue%5D=asnieres-sur-seine&locations%5B7%5D%5Blabel%5D=Asni%C3%A8res-sur-Seine%20%2892600%29&locations%5B7%5D%5Blatitude%5D=48.9185&locations%5B7%5D%5Blongitude%5D=2.29286&locations%5B8%5D%5Bvalue%5D=gennevilliers&locations%5B8%5D%5Blabel%5D=Gennevilliers%20%2892230%29&locations%5B8%5D%5Blatitude%5D=48.9319&locations%5B8%5D%5Blongitude%5D=2.2877&agency=&minSurface=28&maxPrice=750&sort=date-down&layoutType=list&page=1&recentlySold=false
   pattern: /annonce-location-
 - name: ERA
-  url: https://www.eraimmobilier.com/louer/Saint-Ouen-c12996,Aubervilliers-c13126,Saint-Denis-c33536,Pantin-c11708,Paris%20%28Toute%20la%20ville%29-c36743,Clichy-c25351?page=1&prix_to=850&surface_from=22&display=list
+  url: https://www.eraimmobilier.com/louer/Saint-Ouen-c12996,Aubervilliers-c13126,Saint-Denis-c33536,Pantin-c11708,Paris%20%28Toute%20la%20ville%29-c36743,Clichy-c25351?page=1&prix_to=750&surface_from=28&display=list
   exclude: /louer/[^/]*-c\d+
 - name: Procivis
   url: https://www.procivis.fr/louer?locations%5B%5D=CT93070&locations%5B%5D=CT92024&locations%5B%5D=CT93066&locations%5B%5D=CT93001&locations%5B%5D=CT93055&locations%5B%5D=CT92004&locations%5B%5D=CT92036&radius=1&max_price=850&sort=newest&commit=Rechercher
@@ -90,10 +52,6 @@ sites:
 - name: Moriss Immobilier
   url: https://www.morissimmobilier.com/louer-appartements/?type=Appartement&surface=22&nb-bedrooms=&budget=850
   pattern: /biens/
-- name: Saint-Denis Immobilier
-  url: https://saint-denis-immobilier.fr/louer/?pmax=850&smin=22
-  pattern: /bien/
-  exclude: /bien/(local|parking|box|bureau|commerce|cave)
 - name: L'Adresse
   url: https://www.ladresse.com/recherche/location/tous-types/saint-ouen-93400?filtres=budget_max=850
   pattern: /annonce/location/(appartement|studio|maison)/(saint-ouen[a-z-]*-93400|clichy-92110|saint-denis-932[01]0|aubervilliers-93300|pantin-93500|paris-750(17|18))/
@@ -120,7 +78,7 @@ sites:
   mode: http
   pattern: /fiches/3-32-
   exclude: (parking|box|bureau|local)
-  max_price: 850
+  max_price: 750
 - name: Agences 19
   url: https://agences19.fr/nos-annonces/?_bien_mandat=Location
   pattern: /bien/
@@ -145,95 +103,48 @@ sites:
   empty_text: Aucun bien ne correspond
   exclude: /(achat|maison|agence|outils|investissement|devenir|vendre|gestion|syndic|actualites|location-(maison|appartement)/?$)
 - name: Oralia
-  url: https://oralia.fr/nos-annonces?locations=Saint-Ouen+-+93400&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
+  url: https://oralia.fr/nos-annonces?locations=Saint-Ouen+-+93400&price%5BminPrice%5D=&price%5BmaxPrice%5D=750&surface%5BminSurface%5D=28&surface%5BmaxSurface%5D=&type=rental&from=filter
   exclude: nos-annonces
 - name: Oralia Paris
-  url: https://oralia.fr/nos-annonces?locations=PARIS&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
+  url: https://oralia.fr/nos-annonces?locations=PARIS&price%5BminPrice%5D=&price%5BmaxPrice%5D=750&surface%5BminSurface%5D=28&surface%5BmaxSurface%5D=&type=rental&from=filter
   exclude: nos-annonces
 - name: Oralia Clichy
-  url: https://oralia.fr/nos-annonces?locations=clichy&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
-  exclude: nos-annonces
-- name: Oralia Aubervilliers
-  url: https://oralia.fr/nos-annonces?locations=Aubervilliers+-+93300&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
-  exclude: nos-annonces
-- name: Oralia Asnieres
-  url: https://oralia.fr/nos-annonces?locations=Asni%C3%A8res-sur-Seine+-+92600&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
-  exclude: nos-annonces
-- name: Oralia Gennevilliers
-  url: https://oralia.fr/nos-annonces?locations=Gennevilliers+-+92230&price%5BminPrice%5D=&price%5BmaxPrice%5D=850&surface%5BminSurface%5D=22&surface%5BmaxSurface%5D=&type=rental&from=filter
+  url: https://oralia.fr/nos-annonces?locations=clichy&price%5BminPrice%5D=&price%5BmaxPrice%5D=750&surface%5BminSurface%5D=28&surface%5BmaxSurface%5D=&type=rental&from=filter
   exclude: nos-annonces
 - name: CDC Habitat 92
-  url: https://www.cdc-habitat.fr/recherche/location/ile-de-france/hauts-de-seine?nbLoyerMax=850&nbPiece[]=1&nbPiece[]=2
+  url: https://www.cdc-habitat.fr/recherche/location/ile-de-france/hauts-de-seine?nbLoyerMax=750&nbPiece[]=1&nbPiece[]=2
   exclude: (?i)/recherche/
-- name: Century 21 Ami Asnieres
-  url: https://www.century21lamiimmobilier.com/annonces/location/
-  mode: http
-  pattern: /trouver_logement/detail/|/detail/
+  pattern: /annonces-immobilieres/location/ile-de-france/[^/]+/(saint-ouen|clichy|paris)[^/]*/
 - name: Century 21
-  url: https://www.century21.fr/annonces/f/location-maison-appartement/v-asnieres+sur+seine-aubervilliers-clichy-gennevilliers-pantin-paris/cpv-93210_st+denis-93400_st+ouen/s-22-/st-0-/b-0-850/
+  url: https://www.century21.fr/annonces/f/location-maison-appartement/v-asnieres+sur+seine-aubervilliers-clichy-gennevilliers-pantin-paris/cpv-93210_st+denis-93400_st+ouen/s-28-/st-0-/b-0-750/
   pattern: /trouver_logement/detail/
 - name: ParuVendu
-  url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=850&sur0=22
+  url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=750&sur0=28
   pattern: /immobilier/location/[a-z-]+/\d+A1K
-  max_price: 850
+  max_price: 750
 - name: Generation Immo
   url: https://www.generation-immo.fr/a-louer/1
   mode: http
   pattern: /\d+-[^/]+\.html$
   exclude: /\d+-parking\.html|maison
-  max_price: 850
+  max_price: 750
 - name: Guy Hoquet Saint-Ouen
   url: https://www.guy-hoquet.com/recherche/location?ville=Saint-Ouen-sur-Seine&cp=93400
   pattern: /location/appartement-[^/]*-93\d\d\d-
   wait: 5000
-  max_price: 850
+  max_price: 750
 - name: Guy Hoquet Clichy
   url: https://www.guy-hoquet.com/recherche/location?ville=Clichy&cp=92110
   pattern: /location/appartement-[^/]*-92\d\d\d-
   wait: 5000
-  max_price: 850
-- name: Guy Hoquet Aubervilliers
-  url: https://www.guy-hoquet.com/recherche/location?ville=Aubervilliers&cp=93300
-  pattern: /location/appartement-[^/]*-93\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Saint-Denis
-  url: https://www.guy-hoquet.com/recherche/location?ville=Saint-Denis&cp=93200
-  pattern: /location/appartement-[^/]*-93\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Pantin
-  url: https://www.guy-hoquet.com/recherche/location?ville=Pantin&cp=93500
-  pattern: /location/appartement-[^/]*-93\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Kremlin-Bicetre
-  url: https://www.guy-hoquet.com/recherche/location?ville=Le%20Kremlin-Bic%C3%AAtre&cp=94270
-  pattern: /location/appartement-[^/]*-94\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Villejuif
-  url: https://www.guy-hoquet.com/recherche/location?ville=Villejuif&cp=94800
-  pattern: /location/appartement-[^/]*-94\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Asnieres
-  url: https://www.guy-hoquet.com/recherche/location?ville=Asni%C3%A8res-sur-Seine&cp=92600
-  pattern: /location/appartement-[^/]*-92\d\d\d-
-  wait: 5000
-  max_price: 850
-- name: Guy Hoquet Gennevilliers
-  url: https://www.guy-hoquet.com/recherche/location?ville=Gennevilliers&cp=92230
-  pattern: /location/appartement-[^/]*-92\d\d\d-
-  wait: 5000
-  max_price: 850
+  max_price: 750
 - name: Guy Hoquet Paris
   url: https://www.guy-hoquet.com/recherche/location?ville=Paris&cp=75018
   pattern: /location/appartement-[^/]*-750(09|10|17|18|19)-
   wait: 5000
-  max_price: 850
+  max_price: 750
 - name: Sergic
-  url: https://www.sergic.com/rechercher-un-bien/?type=location&budget=0-850&city=Saint-Ouen-sur-Seine
+  url: https://www.sergic.com/rechercher-un-bien/?type=location&budget=0-750&city=Saint-Ouen-sur-Seine
   exclude: rechercher-un-bien
 - name: Parisloc
   url: https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&localisation=&TYPE_BIEN=appartement&PRIX_MIN=&PRIX_MAX=850&SURFACE_MIN=22&SURFACE_MAX=&submit=Rechercher
@@ -244,10 +155,6 @@ sites:
   url: https://www.century21-wilson-st-ouen.com/annonces/location/
   mode: http
   pattern: /trouver_logement/detail/|/detail/
-- name: IBI Immobilier
-  url: https://www.ibi-immobilier.fr/location/1
-  mode: http
-  exclude: ^/location/\d+$
 - name: FA2I
   url: https://www.fa2i.fr/catalog/advanced_search_result.php?action=update_search&search_id=&C_28_search=EGAL&C_28_type=UNIQUE&C_28=Location&C_28_tmp=Location&C_65_search=CONTIENT&C_65_type=TEXT&C_65=&C_27_search=EGAL&C_27_type=TEXT&C_27=1&C_27_tmp=1&C_34_MIN=22&C_34_search=COMPRIS&C_34_type=NUMBER&C_31_MAX=850&C_31_search=COMPRIS&C_31_type=NUMBER&keywords=&C_34_MAX=&C_31_MIN=&C_33_search=COMPRIS&C_33_type=NUMBER&C_33_MIN=&C_38_search=COMPRIS&C_38_type=NUMBER&C_38_MIN=
   mode: http
@@ -261,30 +168,11 @@ sites:
   url: https://www.inli.fr/locations/offres/clichy-92110_v:92110/
   pattern: /location-(appartement|maison)-
   max_price: 680
-- name: Inli Aubervilliers
-  url: https://www.inli.fr/locations/offres/aubervilliers-93300_v:93300/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
-- name: Inli Saint-Denis
-  url: https://www.inli.fr/locations/offres/saint-denis-93200_v:93200/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
-- name: Inli Pantin
-  url: https://www.inli.fr/locations/offres/pantin-93500_v:93500/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
 - name: Inli Paris
   url: https://www.inli.fr/locations/offres/paris_d:75/
   pattern: /location-(appartement|maison)-
   max_price: 680
-- name: Inli Kremlin-Bicetre
-  url: https://www.inli.fr/locations/offres/le-kremlin-bicetre-94270_v:94270/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
-- name: Inli Villejuif
-  url: https://www.inli.fr/locations/offres/villejuif-94800_v:94800/
-  pattern: /location-(appartement|maison)-
-  max_price: 680
 - name: CDC Habitat 93
-  url: https://www.cdc-habitat.fr/recherche/location/ile-de-france/seine-saint-denis?nbLoyerMax=850&nbPiece[]=1&nbPiece[]=2
+  url: https://www.cdc-habitat.fr/recherche/location/ile-de-france/seine-saint-denis?nbLoyerMax=750&nbPiece[]=1&nbPiece[]=2
   exclude: (?i)/recherche/
+  pattern: /annonces-immobilieres/location/ile-de-france/[^/]+/(saint-ouen|clichy|paris)[^/]*/

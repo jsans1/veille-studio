@@ -77,6 +77,38 @@ def price_of(summary: str):
     return float(re.sub(r"[ .]", "", mt.group(1))) if mt else None
 
 
+# Critères globaux (resserrés le 2 décembre 2026)
+GLOBAL_MAX_PRICE = 750
+GLOBAL_MIN_SURFACE = 28
+ZONES_OK = {"75009", "75010", "75017", "75018", "75019", "93400", "92110"}
+ARRONDISSEMENTS_OK = {9, 10, 17, 18, 19}
+VILLES_HORS_ZONE = re.compile(
+    r"((?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
+    r"drancy|stains|bobigny|montreuil|bagnolet|ivry|montrouge|bagneux|clichy-sous-bois|"
+    r"la-courneuve|epinay|argenteuil|colombes|levallois|neuilly|chatillon|vitry)", re.I)
+
+
+def hors_criteres(url: str, summary: str):
+    """Renvoie la raison du rejet, ou None si l'annonce peut être notifiée."""
+    s = summary or ""
+    prix = price_of(s)
+    if prix and prix > GLOBAL_MAX_PRICE:
+        return f"loyer {prix:.0f} €"
+    surf = re.search(r"(\d+(?:[.,]\d+)?) m²", s)
+    if surf and float(surf.group(1).replace(",", ".")) < GLOBAL_MIN_SURFACE:
+        return f"surface {surf.group(1)} m²"
+    texte = f"{s} {url}"
+    cps = set(re.findall(r"(?<!\d)((?:75|92|93|94|95)\d{3})(?!\d)", texte))
+    if cps:
+        return None if cps & ZONES_OK else f"code postal {', '.join(sorted(cps))}"
+    arr = re.search(r"paris[- ](\d{1,2})(?:e|eme|ème)?\b", url, re.I)
+    if arr and int(arr.group(1)) not in ARRONDISSEMENTS_OK:
+        return f"Paris {arr.group(1)}e"
+    if VILLES_HORS_ZONE.search(url):
+        return "ville hors zone"
+    return None
+
+
 def extract_listings(html: str, base_url: str, pattern: str, exclude: str | None,
                      keep_query: bool) -> list[tuple[str, str]]:
     """Renvoie [(lien, résumé)] pour chaque lien d'annonce de la page."""
@@ -312,6 +344,12 @@ def run() -> int:
                 print(f"{key}: rien de nouveau")
                 continue
 
+            avant = len(new)
+            new = [l for l in new if not hors_criteres(l, summaries.get(l))]
+            if len(new) < avant:
+                print(f"{key}: {avant - len(new)} annonce(s) hors critères globaux")
+            if not new:
+                continue
             max_price = site.get("max_price")
             if max_price:
                 kept = [l for l in new if (price_of(summaries.get(l)) or 0) <= max_price]
