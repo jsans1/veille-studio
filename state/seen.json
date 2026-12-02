@@ -5,6 +5,8 @@
   "SGL": 0
  },
  "fails": {
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
   "Figaro Immobilier": 3
  },
  "seen": {
@@ -205,6 +207,30 @@
    "https://www.generation-immo.fr/2086-studio-avec-parking.html"
   ],
   "Guy Hoquet": [
+   "https://www.guy-hoquet.com/agence/caluire-et-cuire/achat-vente/appartement-2-pieces-villeurbanne-69100-GT0059-2297",
+   "https://www.guy-hoquet.com/agence/caluire-et-cuire/achat-vente/appartement-3-pieces-lyon-69005-GT0059-2146",
+   "https://www.guy-hoquet.com/agence/caluire-et-cuire/achat-vente/appartement-3-pieces-villeurbanne-69100-GT0059-2314",
+   "https://www.guy-hoquet.com/agence/caluire-et-cuire/achat-vente/appartement-4-pieces-lyon-69003-GT0059-2319",
+   "https://www.guy-hoquet.com/agence/caluire-et-cuire/achat-vente/local-caluire-et-cuire-69300-GT0059-2238",
+   "https://www.guy-hoquet.com/agence/cambo-les-bains/achat-vente/maison-6-pieces-hasparren-64240-GT0882-5190",
+   "https://www.guy-hoquet.com/agence/charnay-les-macon/achat-vente/maison-4-pieces-charnay-les-macon-71850-GT1202-1166",
+   "https://www.guy-hoquet.com/agence/chartres/achat-vente/bureaux-chartres-28000-GT0080-3961",
+   "https://www.guy-hoquet.com/agence/clermont-de-loise/achat-vente/appartement-2-pieces-clermont-60600-GT0093-27169",
+   "https://www.guy-hoquet.com/agence/eaubonne/achat-vente/appartement-4-pieces-eaubonne-95600-GT1152-1639A",
+   "https://www.guy-hoquet.com/agence/elbeuf/achat-vente/appartement-3-pieces-caudebec-les-elbeuf-76320-GT1153-JLF2115",
+   "https://www.guy-hoquet.com/agence/feurs/achat-vente/maison-6-pieces-feurs-42110-GT0127-8075",
+   "https://www.guy-hoquet.com/agence/feurs/achat-vente/maison-6-pieces-rozier-en-donzy-42810-GT0127-7053",
+   "https://www.guy-hoquet.com/agence/lieusaint/achat-vente/maison-4-pieces-savigny-le-temple-77176-GT0195-801576",
+   "https://www.guy-hoquet.com/agence/mauguio/achat-vente/maison-4-pieces-mauguio-34130-GT1171-1971",
+   "https://www.guy-hoquet.com/agence/neuville-aux-bois/achat-vente/maison-6-pieces-villereau-45170-GT0265-2273",
+   "https://www.guy-hoquet.com/agence/peronne/achat-vente/maison-3-pieces-peronne-80200-GT0310-6044SC",
+   "https://www.guy-hoquet.com/agence/poitiers/achat-vente/appartement-4-pieces-poitiers-86000-GT0512-GHP-3812",
+   "https://www.guy-hoquet.com/agence/saint-aubin-les-elbeuf/achat-vente/maison-4-pieces-elbeuf-76500-GT1154-AD2175",
+   "https://www.guy-hoquet.com/agence/sainte-maxime/achat-vente/appartement-3-pieces-sainte-maxime-83120-GT0547-2667",
+   "https://www.guy-hoquet.com/agence/soisy-sur-seine/achat-vente/appartement-2-pieces-soisy-sur-seine-91450-GT0721-1603",
+   "https://www.guy-hoquet.com/agence/tarascon/achat-vente/appartement-3-pieces-beaucaire-30300-GT0387-10064",
+   "https://www.guy-hoquet.com/agence/toulouse-centre/achat-vente/maison-7-pieces-toulouse-31500-GT0391-1061",
+   "https://www.guy-hoquet.com/agence/vertou/achat-vente/maison-7-pieces-vertou-44120-GT0488-JC1509",
    "https://www.guy-hoquet.com/location/appartement-1-piece-paris-75018-1473590",
    "https://www.guy-hoquet.com/location/appartement-1-piece-paris-75018-1913790",
    "https://www.guy-hoquet.com/location/appartement-1-piece-saint-denis-93200-1255942",
@@ -401,6 +427,7 @@
    "https://www.orpi.com/annonce-location-appartement-t1-paris-11-75011-1aafdef3-a765-4305-ae46-dd37bccbbf10",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-15-75015-ae367070-e9a2-48d1-bb60-3a2a6db56900",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-18-75018-7d28dea7-2366-4180-a23a-1c0c8e96dcc7",
+   "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-1daf1b1c-4dab-41e3-aa58-8a39376b72bc",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-aae45965-2194-4b4c-9745-38a7aa03d6db",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-3-75003-8a8eff43-5236-4fc2-ab02-b27ea70f9676",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-7-75007-fc6aa46a-689a-475e-b328-531e75f43b0d",
