@@ -80,8 +80,8 @@ def price_of(summary: str):
 # Critères globaux (resserrés le 2 décembre 2026)
 GLOBAL_MAX_PRICE = 750
 GLOBAL_MIN_SURFACE = 28
-ZONES_OK = {"75009", "75010", "75017", "75018", "75019", "93400", "92110"}
-ARRONDISSEMENTS_OK = {9, 10, 17, 18, 19}
+ZONES_OK = {f"750{i:02d}" for i in range(1, 21)} | {"75116", "93400", "92110"}
+ARRONDISSEMENTS_OK = set(range(1, 21))
 VILLES_HORS_ZONE = re.compile(
     r"((?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
     r"drancy|stains|bobigny|montreuil|bagnolet|ivry|montrouge|bagneux|clichy-sous-bois|"

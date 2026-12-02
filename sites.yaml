@@ -13,20 +13,8 @@ sites:
 - name: Bienici Clichy
   url: https://www.bienici.com/recherche/location/clichy-92110/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
-- name: Bienici Paris 17
-  url: https://www.bienici.com/recherche/location/paris-17e-75017/appartement?prix-max=750&surface-min=28&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Paris 18
-  url: https://www.bienici.com/recherche/location/paris-18e-75018/appartement?prix-max=750&surface-min=28&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Paris 10
-  url: https://www.bienici.com/recherche/location/paris-10e-75010/appartement?prix-max=750&surface-min=28&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Paris 19
-  url: https://www.bienici.com/recherche/location/paris-19e-75019/appartement?prix-max=750&surface-min=28&mode=liste
-  pattern: /annonce/location/
-- name: Bienici Paris 9
-  url: https://www.bienici.com/recherche/location/paris-9e-75009/appartement?prix-max=750&surface-min=28&mode=liste
+- name: Bienici Paris
+  url: https://www.bienici.com/recherche/location/paris-75000/appartement?prix-max=750&surface-min=28&mode=liste
   pattern: /annonce/location/
 - name: Laforet Saint-Ouen
   url: https://www.laforet.com/ville/location-appartement-saint-ouen-93400
@@ -140,7 +128,7 @@ sites:
   max_price: 750
 - name: Guy Hoquet Paris
   url: https://www.guy-hoquet.com/recherche/location?ville=Paris&cp=75018
-  pattern: /location/appartement-[^/]*-750(09|10|17|18|19)-
+  pattern: /location/appartement-[^/]*-75\d\d\d-
   wait: 5000
   max_price: 750
 - name: Sergic
