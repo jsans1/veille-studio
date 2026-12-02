@@ -5,7 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -460,7 +459,9 @@
   "Laforet Paris 17": [
    "https://www.laforet.com/agence-immobiliere/courbevoie/louer/paris-17/appartement-5-pieces-53035692",
    "https://www.laforet.com/agence-immobiliere/neuillysurseine/louer/paris-17/appartement-2-pieces-52835618",
+   "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-1-piece-53033935",
    "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-2-pieces-17960576",
+   "https://www.laforet.com/agence-immobiliere/paris17batignolles/louer/paris-17/appartement-3-pieces-53049222",
    "https://www.laforet.com/agence-immobiliere/paris17guymoquet/louer/paris-17/appartement-2-pieces-21495275",
    "https://www.laforet.com/agence-immobiliere/paris17levis/louer/paris-17/appartement-2-pieces-16884984",
    "https://www.laforet.com/agence-immobiliere/paris17levis/louer/paris-17/appartement-2-pieces-53039043",
