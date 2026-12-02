@@ -5,9 +5,18 @@
   "SGL": 0
  },
  "fails": {
-  "CDC Habitat 92": 1,
-  "CDC Habitat 93": 1,
-  "Figaro Immobilier": 3
+  "Figaro Immobilier": 3,
+  "Guy Hoquet Asnieres": 1,
+  "Guy Hoquet Aubervilliers": 1,
+  "Guy Hoquet Clichy": 1,
+  "Guy Hoquet Gennevilliers": 1,
+  "Guy Hoquet Kremlin-Bicetre": 1,
+  "Guy Hoquet Pantin": 1,
+  "Guy Hoquet Paris": 1,
+  "Guy Hoquet Saint-Denis": 1,
+  "Guy Hoquet Saint-Ouen": 1,
+  "Guy Hoquet Villejuif": 1,
+  "Sabimmo": 1
  },
  "seen": {
   "AVL Immobilier": [
@@ -306,6 +315,7 @@
    "https://www.inli.fr/location-appartement-paris-75010/441-4283-562",
    "https://www.inli.fr/location-appartement-paris-75011/PRV-251729",
    "https://www.inli.fr/location-appartement-paris-75011/PRV-252778",
+   "https://www.inli.fr/location-appartement-paris-75012/441-4282-390",
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217367",
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217514",
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217541",
@@ -429,6 +439,7 @@
    "https://www.orpi.com/annonce-location-appartement-t1-paris-18-75018-7d28dea7-2366-4180-a23a-1c0c8e96dcc7",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-1daf1b1c-4dab-41e3-aa58-8a39376b72bc",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-aae45965-2194-4b4c-9745-38a7aa03d6db",
+   "https://www.orpi.com/annonce-location-appartement-t1-paris-19-75019-df7b9725-1b84-483a-98c6-744e11c5dee5",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-3-75003-8a8eff43-5236-4fc2-ab02-b27ea70f9676",
    "https://www.orpi.com/annonce-location-appartement-t1-paris-7-75007-fc6aa46a-689a-475e-b328-531e75f43b0d",
    "https://www.orpi.com/annonce-location-appartement-t2-la-courneuve-93120-4b30afc9-e800-4eee-a3d8-8d8e3e090454",
