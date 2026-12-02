@@ -64,7 +64,8 @@ def _summarize(text: str) -> str:
     price = re.search(r"(?<![\w.,])(\d{1,2}[ .]?\d{3}|\d{3})(?:[.,]\d{1,2})?\s?(€|euros?\b)", t, re.I)
     if price:
         parts.append(re.sub(r"\s?(€|euros?)$", " €", price.group(0), flags=re.I))
-    place = re.search(r"\b(75|92|93|94|95)\d{3}\b[^|€\d]{0,40}", t)
+    place = re.search(r"\b(75|92|93|94|95)\d{3}\b[^|€\d]{0,40}", t) or \
+        re.search(r"(?:\((?:0[1-9]|[1-8]\d|9[0-5])\d{3}\)|\b(?:0[1-9]|[1-8]\d|9[0-5])\d{3}\b(?= ?[A-Za-zÀ-ÿ]))[^|€\d]{0,40}", t)
     if place:
         parts.append(place.group(0).strip(" -,|"))
     if len(parts) >= 2:
@@ -99,6 +100,8 @@ def hors_criteres(url: str, summary: str):
         return f"surface {surf.group(1)} m²"
     texte = f"{s} {url}"
     cps = set(re.findall(r"(?<!\d)((?:75|92|93|94|95)\d{3})(?!\d)", texte))
+    cps |= set(re.findall(r"\(((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\)|\b((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\b(?= ?[A-Za-zÀ-ÿ])", s) and
+               [a or b for a, b in re.findall(r"\(((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\)|\b((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\b(?= ?[A-Za-zÀ-ÿ])", s)])
     if cps:
         return None if cps & ZONES_OK else f"code postal {', '.join(sorted(cps))}"
     arr = re.search(r"paris[- ](\d{1,2})(?:e|eme|ème)?\b", url, re.I)
