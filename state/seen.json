@@ -5,10 +5,7 @@
   "SGL": 0
  },
  "fails": {
-  "Agence La Garenne": 1,
-  "Figaro Immobilier": 3,
-  "Generation Immo": 1,
-  "IBI Immobilier": 3
+  "Figaro Immobilier": 3
  },
  "seen": {
   "AVL Immobilier": [
@@ -82,6 +79,7 @@
   ],
   "Bienici Paris 10": [
    "https://www.bienici.com/annonce/location/bagnolet/appartement/1piece/guy-hoquet-18-GT0191-1861",
+   "https://www.bienici.com/annonce/location/bagnolet/appartement/5pieces/apimo-87487446",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag752352-562264700",
    "https://www.bienici.com/annonce/location/paris-6e/appartement/1piece/ag313862-563957480"
   ],
