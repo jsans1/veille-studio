@@ -8,13 +8,10 @@
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
-  "Guy Hoquet Clichy": 2,
   "Guy Hoquet Gennevilliers": 1,
   "Guy Hoquet Kremlin-Bicetre": 1,
   "Guy Hoquet Pantin": 1,
-  "Guy Hoquet Paris": 2,
   "Guy Hoquet Saint-Denis": 1,
-  "Guy Hoquet Saint-Ouen": 2,
   "Guy Hoquet Villejuif": 1
  },
  "seen": {
@@ -288,6 +285,13 @@
   ],
   "Guy Hoquet Paris": [
    "https://www.guy-hoquet.com/agence/courbevoie/location/appartement-2-pieces-paris-75017-GT0100-1332",
+   "https://www.guy-hoquet.com/agence/gentilly/location/appartement-3-pieces-paris-15-e-arrondissement-75015-GT0672-92128",
+   "https://www.guy-hoquet.com/agence/paris-10-bonne-nouvelle/location/appartement-2-pieces-paris-75002-GT0282-2884",
+   "https://www.guy-hoquet.com/agence/paris-12-daumesnil-bizot/location/appartement-3-pieces-paris-75020-GT0862-3731",
+   "https://www.guy-hoquet.com/agence/paris-12-daumesnil-bizot/location/appartement-4-pieces-paris-75012-GT0862-3583",
+   "https://www.guy-hoquet.com/agence/paris-13-maisonblanche/location/appartement-5-pieces-paris-75014-GT1047-2026JH071",
+   "https://www.guy-hoquet.com/agence/paris-14-plaisance-pernety/location/appartement-2-pieces-paris-75015-GT0291-L1153",
+   "https://www.guy-hoquet.com/agence/paris-20-gambetta-1/location/appartement-2-pieces-paris-75020-GT1029-1423",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2693",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2697",
