@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -347,11 +348,13 @@
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-212925",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-212981",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-216195",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-216203",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277661",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277676",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277684",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277693",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-327666",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-327674",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-349125",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-386080"
   ],
@@ -421,6 +424,7 @@
    "https://www.inli.fr/location-appartement-st-denis-93200/PRV-332038"
   ],
   "Inli Saint-Ouen": [
+   "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/PRV-330148",
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1113L",
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1131L",
    "https://www.inli.fr/location-appartement-st-ouen-sur-seine-93400/x3F-0718-1225L",
