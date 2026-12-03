@@ -5,7 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -74,6 +73,7 @@
    "https://www.bienici.com/annonce/location/clichy/appartement/2pieces/ag941973-562431314",
    "https://www.bienici.com/annonce/location/clichy/appartement/3pieces/guy-hoquet-immo-facile-6417691",
    "https://www.bienici.com/annonce/location/clichy/appartement/4pieces/nockee-prop_ad_032wYCRh0iSNh7GOHyRQH2",
+   "https://www.bienici.com/annonce/location/colombes/appartement/1piece/mgc-ancien-SNI_0000_389661",
    "https://www.bienici.com/annonce/location/colombes/appartement/4pieces/nockee-prop_ad_031aqyddG0r6Fvoru6zu1y",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/5pieces/ag603630-514172303"
   ],
@@ -294,6 +294,7 @@
    "https://www.guy-hoquet.com/agence/paris-12-daumesnil-bizot/location/appartement-4-pieces-paris-75012-GT0862-3583",
    "https://www.guy-hoquet.com/agence/paris-13-maisonblanche/location/appartement-5-pieces-paris-75014-GT1047-2026JH071",
    "https://www.guy-hoquet.com/agence/paris-14-plaisance-pernety/location/appartement-2-pieces-paris-75015-GT0291-L1153",
+   "https://www.guy-hoquet.com/agence/paris-17-cardinet/location/appartement-2-pieces-paris-16-e-arrondissement-75016-GT1180-88921",
    "https://www.guy-hoquet.com/agence/paris-20-gambetta-1/location/appartement-2-pieces-paris-75020-GT1029-1423",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2693",
