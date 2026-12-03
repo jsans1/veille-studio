@@ -5,7 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -76,6 +75,7 @@
    "https://www.bienici.com/annonce/location/clichy/appartement/4pieces/nockee-prop_ad_032wYCRh0iSNh7GOHyRQH2",
    "https://www.bienici.com/annonce/location/colombes/appartement/1piece/mgc-ancien-SNI_0000_389661",
    "https://www.bienici.com/annonce/location/colombes/appartement/4pieces/nockee-prop_ad_031aqyddG0r6Fvoru6zu1y",
+   "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/hektor-agenceepoque-710",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/5pieces/ag603630-514172303"
   ],
   "Bienici Gennevilliers": [
@@ -92,6 +92,7 @@
   "Bienici Paris": [
    "https://www.bienici.com/annonce/location/bagnolet/appartement/1piece/guy-hoquet-18-GT0191-1861",
    "https://www.bienici.com/annonce/location/bagnolet/appartement/5pieces/apimo-87487446",
+   "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/hektor-agenceepoque-710",
    "https://www.bienici.com/annonce/location/vitry-sur-seine/appartement/1piece/netty-company54028bva-appt-13701"
   ],
   "Bienici Paris 10": [
@@ -150,6 +151,7 @@
   "Bienici Saint-Ouen": [
    "https://www.bienici.com/annonce/location/la-courneuve/appartement/1piece/ag755239-559295120",
    "https://www.bienici.com/annonce/location/la-courneuve/appartement/1piece/ag755239-561573974",
+   "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/hektor-agenceepoque-710",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/5pieces/ag603630-514172303",
    "https://www.bienici.com/annonce/location/saint-ouen/appartement/1piece/ag752861-506964821",
    "https://www.bienici.com/annonce/location/saint-ouen/appartement/1piece/ag752861-507991829",
