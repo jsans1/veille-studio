@@ -34,7 +34,7 @@ DEFAULT_PATTERN = r"\d{4,}"  # la plupart des annonces ont un identifiant numér
 GLOBAL_EXCLUDE = r"(\.(jpe?g|png|webp|gif|pdf)(\?|$)|/photos?/|photo_cached|^tel:|^mailto:|^javascript:|[?&]page=|/page/\d|/agences?/?$|/agence-immobiliere/[^/]+/?$|/contact|/estimation|/actus?/|/blog|/conseils?)"
 TRACKING_PARAMS = re.compile(r"^(utm_|fbclid|gclid|xtor|at_|_ga|search_id$|offset$|phpsessid$|oscsid$|sid$)", re.I)
 MAX_NOTIFS_PER_SITE = 8  # au-delà : probablement un changement de mise en page
-FAIL_ALERT_AFTER = 3
+FAIL_ALERT_AFTER = 6  # 2 h d'échecs : évite les alertes pour les pages qui flanchent puis reviennent
 
 DEBUG = os.environ.get("DEBUG") == "1"
 
@@ -222,7 +222,15 @@ class Fetcher:
                                                   viewport={"width": 1366, "height": 900})
         page = self._ctx.new_page()
         try:
-            resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            from playwright.sync_api import TimeoutError as PWTimeout
+            try:
+                resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            except PWTimeout:
+                # Site lent (pubs, scripts tiers) : si la page est quand même affichée, on la lit
+                if len(page.content()) < 5000:
+                    raise
+                print(f"   {url[:60]} : chargement lent, page lue quand même")
+                resp = None
             if resp is not None and resp.status >= 400:
                 raise RuntimeError(f"HTTP {resp.status}")
             page.wait_for_timeout(wait_ms)
