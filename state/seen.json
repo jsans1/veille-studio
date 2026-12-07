@@ -5,9 +5,6 @@
   "SGL": 0
  },
  "fails": {
-  "Clichy Immobilier": 1,
-  "Ernest et Associes": 1,
-  "Espace Carrez": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -99,7 +96,8 @@
    "https://www.bienici.com/annonce/location/malakoff/appartement/1piece/ag922805-563884916",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/hektor-agenceepoque-710",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/5pieces/ag603630-514172303",
-   "https://www.bienici.com/annonce/location/vitry-sur-seine/appartement/1piece/netty-company54028bva-appt-13701"
+   "https://www.bienici.com/annonce/location/vitry-sur-seine/appartement/1piece/netty-company54028bva-appt-13701",
+   "https://www.bienici.com/annonce/location/vitry-sur-seine/appartement/1piece/netty-company54028bva-appt-2566"
   ],
   "Bienici Paris 10": [
    "https://www.bienici.com/annonce/location/bagnolet/appartement/1piece/guy-hoquet-18-GT0191-1861",
