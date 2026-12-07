@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -404,6 +405,8 @@
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217541",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-217798",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-314458",
+   "https://www.inli.fr/location-appartement-paris-75013/PRV-341430",
+   "https://www.inli.fr/location-appartement-paris-75013/PRV-341440",
    "https://www.inli.fr/location-appartement-paris-75013/PRV-341452",
    "https://www.inli.fr/location-appartement-paris-75017/441-1662-3370",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-211011",
@@ -417,6 +420,7 @@
    "https://www.inli.fr/location-appartement-paris-75019/PRV-060720",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-276284",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-331564",
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-331574",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-331740",
    "https://www.inli.fr/location-appartement-paris-75020/PRV-056205",
    "https://www.inli.fr/location-appartement-paris-75020/PRV-056216",
