@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -93,6 +94,7 @@
   "Bienici Paris": [
    "https://www.bienici.com/annonce/location/bagnolet/appartement/1piece/guy-hoquet-18-GT0191-1861",
    "https://www.bienici.com/annonce/location/bagnolet/appartement/5pieces/apimo-87487446",
+   "https://www.bienici.com/annonce/location/le-kremlin-bicetre/appartement/1piece/apimo-87684434",
    "https://www.bienici.com/annonce/location/malakoff/appartement/1piece/ag922805-563884916",
    "https://www.bienici.com/annonce/location/paris-12e/appartement/2pieces/ladresse-1-13209252",
    "https://www.bienici.com/annonce/location/saint-denis/appartement/1piece/hektor-agenceepoque-710",
