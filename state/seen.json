@@ -5,6 +5,8 @@
   "SGL": 0
  },
  "fails": {
+  "CDC Habitat 92": 1,
+  "CDC Habitat 93": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -206,7 +208,8 @@
    "https://www.century21.fr/trouver_logement/detail/17172957741",
    "https://www.century21.fr/trouver_logement/detail/17175387923",
    "https://www.century21.fr/trouver_logement/detail/17183988717",
-   "https://www.century21.fr/trouver_logement/detail/17184493267"
+   "https://www.century21.fr/trouver_logement/detail/17184493267",
+   "https://www.century21.fr/trouver_logement/detail/17201199857"
   ],
   "Century 21 Ami Asnieres": [
    "https://www.century21lamiimmobilier.com/trouver_logement/detail/15847625646",
