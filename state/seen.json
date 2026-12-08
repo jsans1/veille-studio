@@ -5,9 +5,7 @@
   "SGL": 0
  },
  "fails": {
-  "Agence La Garenne": 1,
   "Figaro Immobilier": 3,
-  "Generation Immo": 1,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
   "Guy Hoquet Gennevilliers": 1,
@@ -635,7 +633,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1298136998A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298137079A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298164649A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1298178312A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298178312A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298413633A1KILHAP000"
   ],
   "Procivis": [],
   "Real 31 Clichy": [],
