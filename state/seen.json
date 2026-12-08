@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -370,10 +371,12 @@
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277676",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277684",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-277693",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-319172",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-327664",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-327666",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-327674",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-335748",
+   "https://www.inli.fr/location-appartement-clichy-92110/PRV-335769",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-349125",
    "https://www.inli.fr/location-appartement-clichy-92110/PRV-386080"
   ],
