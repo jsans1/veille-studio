@@ -5,6 +5,7 @@
   "SGL": 0
  },
  "fails": {
+  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
@@ -314,10 +315,12 @@
    "https://www.guy-hoquet.com/agence/paris-15-convention/location/appartement-2-pieces-paris-15-e-arrondissement-75015-GT1022-4648",
    "https://www.guy-hoquet.com/agence/paris-17-cardinet/location/appartement-2-pieces-paris-16-e-arrondissement-75016-GT1180-88921",
    "https://www.guy-hoquet.com/agence/paris-20-gambetta-1/location/appartement-2-pieces-paris-75020-GT1029-1423",
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-1-pieces-paris-75019-GT0305-M2698",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2693",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2697",
-   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-3-pieces-paris-75009-GT0305-M2694"
+   "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-3-pieces-paris-75009-GT0305-M2694",
+   "https://www.guy-hoquet.com/agence/stains/location/appartement-2-pieces-paris-75020-GT0659-780"
   ],
   "Guy Hoquet Saint-Denis": [
    "https://www.guy-hoquet.com/agence/saint-denis/location/appartement-1-pieces-saint-denis-93200-GT0347-4032",
