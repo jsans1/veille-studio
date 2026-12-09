@@ -259,6 +259,9 @@ def hors_horaires() -> bool:
 
 
 def run() -> int:
+    if os.path.exists("PAUSE") and os.environ.get("MODE", "normal") == "normal":
+        print("Veille en pause (fichier PAUSE présent).")
+        return 0
     # GitHub lance parfois les tâches programmées avec des heures de retard :
     # on ne vérifie (et ne notifie) que pendant les horaires voulus.
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hors_horaires():
