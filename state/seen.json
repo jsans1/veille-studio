@@ -5,16 +5,16 @@
   "SGL": 0
  },
  "fails": {
-  "CDC Habitat 92": 1,
-  "CDC Habitat 93": 1,
-  "Ernest et Associes": 1,
   "Figaro Immobilier": 3,
   "Guy Hoquet Asnieres": 1,
   "Guy Hoquet Aubervilliers": 1,
+  "Guy Hoquet Clichy": 1,
   "Guy Hoquet Gennevilliers": 1,
   "Guy Hoquet Kremlin-Bicetre": 1,
   "Guy Hoquet Pantin": 1,
+  "Guy Hoquet Paris": 1,
   "Guy Hoquet Saint-Denis": 1,
+  "Guy Hoquet Saint-Ouen": 1,
   "Guy Hoquet Villejuif": 1
  },
  "seen": {
@@ -644,7 +644,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1298137079A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298164649A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298178312A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1298413633A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298413633A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298439581A1KILHAP000"
   ],
   "Procivis": [],
   "Real 31 Clichy": [],
