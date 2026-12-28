@@ -157,7 +157,7 @@ def hors_criteres(url: str, summary: str, paris_only: bool = False):
     pieces = PLUSIEURS_PIECES.search(s) or PLUSIEURS_PIECES.search(chemin)
     if pieces:
         return f"pas un studio ({pieces.group(0)})"
-    if re.search(r"/(vente|achat|acheter)/", chemin, re.I):
+    if re.search(r"/(vente|achat|acheter)/", chemin, re.I) or re.search(r"\d{2,3}[ .\u202f]\d{3} ?€", s):
         return "vente"
     if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
         return "colocation"
@@ -457,12 +457,20 @@ def run() -> int:
             # qui disparaît puis réapparaît dans la liste
             seen[key] = sorted(previous | set(links))[-500:]
 
+            if site.get("prix_obligatoire"):  # page qui mélange ventes et locations
+                links = [l for l in links if price_of(summaries.get(l)) is not None]
+                new = [l for l in new if l in links]
+            # Site qui laisse en ligne ses biens loués : on ne les mémorise pas, pour être prévenu s'ils se libèrent
+            relocation = site.get("relocation", False)
+
             if first_time:
                 gardes = [l for l in links if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
                 for l in gardes:
                     resume, refus = summaries.get(l) or "", None
                     if price_of(resume) is None:
                         resume, refus = completer(fetcher, l, resume, mode)
+                    if refus == "déjà loué" and relocation:
+                        seen[key] = [x for x in seen[key] if x != l]
                     if not refus:
                         deja_en_ligne.append((key, l, resume))
                 print(f"{key}: première passe, {len(links)} liens mémorisés, {len(gardes)} dans les critères")
@@ -486,7 +494,7 @@ def run() -> int:
                 if not new:
                     continue
             print(f"{key}: {len(new)} nouvelle(s) annonce(s)")
-            if len(new) > MAX_NOTIFS_PER_SITE:
+            if len(new) > MAX_NOTIFS_PER_SITE and not relocation:
                 notify(f"{key} : {len(new)} nouveaux liens",
                        "Beaucoup de nouveautés d'un coup, la page a peut-être changé. Ouvre-la pour vérifier.",
                        click=url, tags=["house"])
@@ -496,6 +504,8 @@ def run() -> int:
                     if price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT:
                         resume, refus = completer(fetcher, l, resume, mode)
                         if refus:
+                            if refus == "déjà loué" and relocation:
+                                seen[key] = [x for x in seen[key] if x != l]
                             print(f"   écartée après lecture de la fiche ({refus}) : {l[:100]}")
                             continue
                     surface = surface_utile(resume)

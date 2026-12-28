@@ -14,83 +14,63 @@ sites:
 - name: Laforet Paris 1
   url: https://www.laforet.com/ville/location-appartement-paris-75001
   pattern: /louer/paris-1/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 2
   url: https://www.laforet.com/ville/location-appartement-paris-75002
   pattern: /louer/paris-2/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 3
   url: https://www.laforet.com/ville/location-appartement-paris-75003
   pattern: /louer/paris-3/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 4
   url: https://www.laforet.com/ville/location-appartement-paris-75004
   pattern: /louer/paris-4/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 5
   url: https://www.laforet.com/ville/location-appartement-paris-75005
   pattern: /louer/paris-5/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 6
   url: https://www.laforet.com/ville/location-appartement-paris-75006
   pattern: /louer/paris-6/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 7
   url: https://www.laforet.com/ville/location-appartement-paris-75007
   pattern: /louer/paris-7/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 8
   url: https://www.laforet.com/ville/location-appartement-paris-75008
   pattern: /louer/paris-8/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 9
   url: https://www.laforet.com/ville/location-appartement-paris-75009
   pattern: /louer/paris-9/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 10
   url: https://www.laforet.com/ville/location-appartement-paris-75010
   pattern: /louer/paris-10/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 11
   url: https://www.laforet.com/ville/location-appartement-paris-75011
   pattern: /louer/paris-11/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 12
   url: https://www.laforet.com/ville/location-appartement-paris-75012
   pattern: /louer/paris-12/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 13
   url: https://www.laforet.com/ville/location-appartement-paris-75013
   pattern: /louer/paris-13/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 14
   url: https://www.laforet.com/ville/location-appartement-paris-75014
   pattern: /louer/paris-14/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 15
   url: https://www.laforet.com/ville/location-appartement-paris-75015
   pattern: /louer/paris-15/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 16
   url: https://www.laforet.com/ville/location-appartement-paris-75016
   pattern: /louer/paris-16/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 17
   url: https://www.laforet.com/ville/location-appartement-paris-75017
   pattern: /louer/paris-17/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 18
   url: https://www.laforet.com/ville/location-appartement-paris-75018
   pattern: /louer/paris-18/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 19
   url: https://www.laforet.com/ville/location-appartement-paris-75019
   pattern: /louer/paris-19/[^/]*-\d{6,}$
-  every: 2
 - name: Laforet Paris 20
   url: https://www.laforet.com/ville/location-appartement-paris-75020
   pattern: /louer/paris-20/[^/]*-\d{6,}$
-  every: 2
 - name: Orpi
   url: https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&locations%5B0%5D%5Bvalue%5D=paris-metropole&locations%5B0%5D%5Blabel%5D=Paris&locations%5B0%5D%5Blatitude%5D=48.8593&locations%5B0%5D%5Blongitude%5D=2.34694&agency=&minSurface=&maxPrice=900&sort=date-down&layoutType=list&page=1&recentlySold=false
   pattern: /annonce-location-
@@ -186,6 +166,8 @@ sites:
   url: https://www.paris-housing.com/fr/annonces/location/paris/studio
   paris_only: true
   pattern: /fr/locations/studios/\d+
+  relocation: true
+  every: 6
 - name: Nestenn
   url: https://nestenn.com/location/studio/paris-75
   paris_only: true
@@ -194,3 +176,4 @@ sites:
   url: https://www.agencessaintferdinand.com/status/location/
   paris_only: true
   pattern: /(property|propriete|bien|biens|annonce)/[^/]+
+  prix_obligatoire: true
