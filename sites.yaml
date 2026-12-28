@@ -170,3 +170,30 @@ sites:
 - name: Inli Paris
   url: https://www.inli.fr/locations/offres/paris_d:75/
   pattern: /location-(appartement|maison)-
+- name: Cabinet Gerloge
+  url: https://www.cabinetgerloge.com/annonces/location/paris
+  paris_only: true
+- name: Cabinet Roche
+  url: https://www.cabinet-roche.fr/location/75-paris/1-paris/4-studio/1
+  paris_only: true
+- name: Studios Paris Montmartre
+  url: https://www.studiosparis.fr/
+  paris_only: true
+- name: Auburtin Paris 18
+  url: https://www.auburtin-immo.com/
+  paris_only: true
+- name: La Bonne Agence
+  url: https://la-bonne-agence.com/
+  paris_only: true
+- name: Gestion Locative Plus
+  url: https://www.gestionlocative-plus.fr/
+  paris_only: true
+- name: Paris-Housing
+  url: https://www.paris-housing.com/fr/annonces/location/paris/paris-18/appartement
+  paris_only: true
+- name: Nestenn
+  url: https://nestenn.com/location/studio/paris-75-gsessionid-a-n4wrl8qavce4zv8ijkhthfccndi28i3b0otzhvrpd5gzuf_xgepq
+  paris_only: true
+- name: Saint Ferdinand
+  url: https://www.agencessaintferdinand.com/
+  paris_only: true

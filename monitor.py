@@ -51,6 +51,20 @@ def normalize(url: str, keep_query: bool = True) -> str:
     return urlunparse((p.scheme, p.netloc.lower(), p.path.rstrip("/") or "/", "", query, ""))
 
 
+def surface_au_sol(texte: str):
+    """Plus grande surface annoncée « au sol » (les parties sous 1,80 m ne comptent pas en loi Carrez)."""
+    t = re.sub(r"[\s\u00a0\u202f]+", " ", texte)
+    nb = r"(\d{1,2}(?:[.,]\d+)?)"
+    vals = re.findall(nb + r" ?m(?:²|2|ètres carrés)[ ,(]{0,3}au sol", t, re.I)
+    vals += re.findall(r"(?:surface )?au sol(?: totale)?(?: d'environ| environ| de| :|:)* ?" + nb + r" ?m(?:²|2)", t, re.I)
+    return max((float(v.replace(",", ".")) for v in vals), default=None)
+
+
+def surface_utile(summary: str):
+    vals = re.findall(r"(\d+(?:[.,]\d+)?) m²", summary or "")
+    return max((float(v.replace(",", ".")) for v in vals), default=None)
+
+
 def _summarize(text: str) -> str:
     """Résume le texte d'une carte d'annonce : type · surface · prix · lieu."""
     t = re.sub(r"[\s\u00a0\u202f]+", " ", text).strip()
@@ -66,9 +80,17 @@ def _summarize(text: str) -> str:
     surf = re.search(r"(\d+(?:[.,]\d+)?)\s?m(²|2)(?!\w)", t, re.I)
     if surf:
         parts.append(f"{surf.group(1)} m²")
+    sol = surface_au_sol(t)
+    if sol:
+        parts.append(f"{sol:g} m² au sol")
     price = re.search(r"(?<![\w.,])(\d{1,2}[ .]?\d{3}|\d{3})(?:[.,]\d{1,2})?\s?(€|euros?\b)", t, re.I)
     if price:
-        parts.append(re.sub(r"\s?(€|euros?)$", " €", price.group(0), flags=re.I))
+        montant = re.sub(r"\s?(€|euros?)$", " €", price.group(0), flags=re.I)
+        # « 857 € + 50 € charges » : on raisonne charges comprises
+        ch = re.match(r"[\s|/a-z]{0,12}\+\s*(\d{1,3})(?:[.,]\d+)?\s?€[\s|]*(?:de |par )?charges", t[price.end():], re.I)
+        if ch:
+            montant = f"{int(price_of(montant)) + int(ch.group(1))} €"
+        parts.append(montant)
     place = re.search(r"\b(75|92|93|94|95)\d{3}\b[^|€\d]{0,40}", t) or \
         re.search(r"(?:\((?:0[1-9]|[1-8]\d|9[0-5])\d{3}\)|\b(?:0[1-9]|[1-8]\d|9[0-5])\d{3}\b(?= ?[A-Za-zÀ-ÿ]))[^|€\d]{0,40}", t)
     if place:
@@ -85,6 +107,7 @@ def price_of(summary: str):
 
 # Critères globaux (28 décembre 2026 : studio à Paris, 900 € maximum)
 GLOBAL_MAX_PRICE = 900
+SURFACE_CONFORT = 20  # deux chats : à partir de là, au sol compris, la notification est prioritaire
 GLOBAL_MIN_SURFACE = 9  # minimum légal d'un logement décent
 ZONES_OK = {f"750{i:02d}" for i in range(1, 21)} | {"75116"}
 ARRONDISSEMENTS_OK = set(range(1, 21))
@@ -423,13 +446,28 @@ def run() -> int:
             else:
                 for l in new:
                     resume = summaries.get(l) or ""
+                    surface = surface_utile(resume)
+                    if not surface or surface < SURFACE_CONFORT:
+                        # La fiche complète précise parfois une surface au sol plus grande
+                        try:
+                            fiche = fetcher.http(l) if mode == "http" else fetcher.browser(l, 1500)
+                            corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
+                            sol = surface_au_sol(corps)
+                            if sol and sol > (surface or 0):
+                                resume += f" · {sol:g} m² au sol"
+                                surface = sol
+                        except Exception as e:  # noqa: BLE001 - simple bonus, on notifie quand même
+                            print(f"   fiche illisible {l[:80]} : {str(e)[:80]}")
+                    grand = surface is not None and surface >= SURFACE_CONFORT
+                    titre = f"{'🐈 Grand studio' if grand else '🏠 Studio'} {f'{surface:g} m² ' if surface else ''}· {key}"
                     message = f"{resume}\n{l}" if resume else l
-                    notify(f"🏠 {key}", message, click=l, tags=["house"], priority=4)
+                    notify(titre, message, click=l, tags=["house"], priority=4 if grand else 3 if surface is None else 2)
             time.sleep(1)
     finally:
         fetcher.close()
 
     if deja_en_ligne:
+        deja_en_ligne.sort(key=lambda x: -(surface_utile(x[2]) or 0))  # les plus grands d'abord
         # Plusieurs messages courts : ntfy transforme les textes de plus de 4 ko en pièce jointe
         for i in range(0, len(deja_en_ligne), 15):
             lot = deja_en_ligne[i:i + 15]
