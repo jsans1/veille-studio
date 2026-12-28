@@ -4,7 +4,7 @@ Vérifie toutes les 20 minutes (lundi-samedi, 7h-20h40) 46 pages d'annonces et e
 
 **Recherche actuelle (28 décembre 2026) : studio ou 1 pièce en location, Paris intra-muros uniquement, 900 € maximum.** Les critères sont en haut de `monitor.py` (section « Critères globaux »).
 
-À partir de 20 m² (surface au sol comprise), la notification est prioritaire (🐈 Grand studio). Les plus petits arrivent sans sonner.
+Minimum 20 m², surface au sol comprise (`SURFACE_CONFORT`) : les plus petits sont écartés après lecture de la fiche. Si la surface reste introuvable, l'annonce est envoyée quand même.
 
 ## Installation (15 minutes)
 
