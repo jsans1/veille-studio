@@ -2,7 +2,9 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "Generation Immo": 1
+ },
  "seen": {
   "AVL Immobilier": [
    "https://www.avl-immobilier.com/fiches/3-32-34_47801002/pantin-appartement-f1-24-m2-750-00-euros-calme-sur-cour.html",
