@@ -332,14 +332,41 @@ class Fetcher:
 
 # ---------------------------------------------------------------- programme
 
-def completer(fetcher, url: str, resume: str, mode: str):
+def lieu_fiche(fiche: str):
+    """Code postal annoncé dans le titre de la fiche (le reste de la page cite aussi d'autres annonces)."""
+    page = BeautifulSoup(fiche, "html.parser")
+    for x in page.find_all("h1") + page.find_all("title"):
+        mt = re.search(r"(?<!\d)((?:0[1-9]|[1-8]\d|9[0-5])\d{3})(?!\d)", x.get_text(" ", strip=True))
+        if mt:
+            return mt.group(1)
+    return None
+
+
+def a_verifier(url: str, resume: str, site: dict) -> bool:
+    """Faut-il ouvrir la fiche avant de notifier ?"""
+    return (site.get("verifier_lieu", False) or not lieu_connu(url, resume)
+            or price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT)
+
+
+def completer(fetcher, url: str, resume: str, mode: str, verifier_lieu: bool = False):
     """Lit la fiche complète : loyer manquant, bien déjà loué, surface au sol. Renvoie (résumé, refus)."""
     try:
         fiche = fetcher.http(url) if mode == "http" else fetcher.browser(url, 1500)
     except Exception as e:  # noqa: BLE001 - simple bonus, on notifie quand même
         print(f"   fiche illisible {url[:80]} : {str(e)[:80]}")
+        if verifier_lieu or not lieu_connu(url, resume):
+            return resume, "lieu non vérifié"
         petite = surface_utile(resume)
         return resume, (f"trop petit, {petite:g} m²" if petite and petite < SURFACE_CONFORT else None)
+    # Paris uniquement : sans preuve que le bien est à Paris, on ne notifie pas
+    cp = lieu_fiche(fiche)
+    if verifier_lieu or not lieu_connu(url, resume):
+        if cp and cp not in ZONES_OK:
+            return resume, f"hors Paris, {cp}"
+        if not cp and (verifier_lieu or not lieu_connu(url, resume)):
+            return resume, "aucune preuve que ce soit à Paris"
+        if cp not in resume:
+            resume += f" · {cp}"
     corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
     if re.search(r"actuellement lou[ée]|bien (?:déjà )?lou[ée]\b|n'est plus disponible", corps, re.I):
         return resume, "déjà loué"
@@ -466,7 +493,7 @@ def run() -> int:
                 if filtre:
                     for l in links:
                         if not hors_criteres(l, summaries.get(l), site.get("paris_only", False)):
-                            print("   FICHE", l[:110], completer(fetcher, l, summaries.get(l) or "", mode))
+                            print("   FICHE", l[:110], completer(fetcher, l, summaries.get(l) or "", mode, site.get("verifier_lieu", False)))
                     page = BeautifulSoup(html, "html.parser")
                     print(f"   PAGE {page.title} {re.sub(r'\s+', ' ', (page.body or page).get_text(' '))[:1800]}")
                     for a in page.find_all("a", href=True):
@@ -493,9 +520,9 @@ def run() -> int:
                 gardes = [l for l in links if l not in ailleurs and not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
                 for l in gardes:
                     resume, refus = summaries.get(l) or "", None
-                    if price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT:
-                        resume, refus = completer(fetcher, l, resume, mode)
-                    if refus == "déjà loué" and relocation:
+                    if a_verifier(l, resume, site):
+                        resume, refus = completer(fetcher, l, resume, mode, site.get("verifier_lieu", False))
+                    if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
                         seen[key] = [x for x in seen[key] if x != l]
                     if not refus:
                         deja_en_ligne.append((key, l, resume))
@@ -527,10 +554,10 @@ def run() -> int:
             else:
                 for l in new:
                     resume = summaries.get(l) or ""
-                    if price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT:
-                        resume, refus = completer(fetcher, l, resume, mode)
+                    if a_verifier(l, resume, site):
+                        resume, refus = completer(fetcher, l, resume, mode, site.get("verifier_lieu", False))
                         if refus:
-                            if refus == "déjà loué" and relocation:
+                            if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
                                 seen[key] = [x for x in seen[key] if x != l]
                             print(f"   écartée après lecture de la fiche ({refus}) : {l[:100]}")
                             continue

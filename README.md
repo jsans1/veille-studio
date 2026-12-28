@@ -29,6 +29,7 @@ Minimum 20 m², surface au sol comprise (`SURFACE_CONFORT`) : les plus petits so
 5. Ensuite, tout tourne seul.
 
 ## Au quotidien
+- Sans code postal ou arrondissement parisien confirmé, une annonce n'est jamais envoyée.
 - Chaque notification contient le lien de l'annonce : touche-la pour l'ouvrir.
 - Si une page tombe en panne 3 fois de suite, tu reçois « Page en panne » avec le nom de la page.
 - Si une page envoie beaucoup de nouveautés d'un coup, tu reçois un seul message te demandant de vérifier la page (souvent un changement de mise en page).

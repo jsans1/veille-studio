@@ -5,6 +5,7 @@
 #   pattern : expression qui reconnaît un lien d'annonce (défaut : un identifiant de 4 chiffres ou plus)
 #   keep_query : true si l'adresse d'une annonce dépend de ce qui suit le "?"
 #   paris_only : true pour rejeter les annonces qui ne mentionnent pas Paris (agences qui couvrent aussi la banlieue)
+#   verifier_lieu : true si la liste n'indique pas la ville : le code postal est lu dans le titre de la fiche
 # Pour retirer une page : supprime son bloc. Pour en ajouter une : copie un bloc.
 
 sites:
@@ -130,9 +131,11 @@ sites:
 - name: ParuVendu
   url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=900
   pattern: /immobilier/location/[a-z-]+/\d+A1K
+  verifier_lieu: true
 - name: ParuVendu 20 m² et plus
   url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=900&sur0=20
   pattern: /immobilier/location/[a-z-]+/\d+A1K
+  verifier_lieu: true
 - name: Generation Immo
   url: https://www.generation-immo.fr/a-louer/1
   mode: http
