@@ -341,6 +341,11 @@ def completer(fetcher, url: str, resume: str, mode: str):
         petite = surface_utile(resume)
         return resume, (f"trop petit, {petite:g} m²" if petite and petite < SURFACE_CONFORT else None)
     corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
+    if DEBUG:
+        pg = BeautifulSoup(fiche, "html.parser")
+        c = re.sub(r"\s+", " ", corps)
+        print("   LIEU", url[-24:], "| TITRE", pg.title and pg.title.get_text(" ", strip=True)[:160], "| H1", [re.sub(r"\s+", " ", h.get_text(" ", strip=True))[:160] for h in pg.find_all("h1")[:2]],
+              "| CP", [c[max(0, m.start()-40):m.end()+25] for m in re.finditer(r"(?<!\d)(?:75|77|78|91|92|93|94|95)\d{3}(?!\d)", c)][:5])
     if re.search(r"actuellement lou[ée]|bien (?:déjà )?lou[ée]\b|n'est plus disponible", corps, re.I):
         return resume, "déjà loué"
     if price_of(resume) is None:
