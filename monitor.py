@@ -391,6 +391,70 @@ def completer(fetcher, url: str, resume: str, mode: str, verifier_lieu: bool = F
     return resume, None
 
 
+# ------------------------------------------------- péniches et bateaux-logements
+
+def lieu_bateau(url: str, texte: str) -> bool:
+    """Ces agences écrivent souvent « Paris » sans code postal, mais aussi « à 10 min de Paris »."""
+    if lieu_connu(url, texte):
+        return True
+    chemin = urlparse(url).path
+    if re.search(r"bateau\+paris\b", chemin, re.I):
+        return True
+    t = re.sub(r"(?:proche|pr[eè]s|min(?:utes)?|aux portes|km|ouest|est|sud|nord)[^|.]{0,12}\bparis\b", " ", texte, flags=re.I)
+    return bool(re.search(r"\bparis\b", t, re.I))
+
+
+def refus_bateau(url: str, resume: str):
+    s = resume or ""
+    prix = price_of(s)
+    if prix and prix > GLOBAL_MAX_PRICE:
+        return f"loyer {prix:.0f} €"
+    cps = set(re.findall(r"(?<!\d)((?:7[5789]|9[1-5])\d{3})(?!\d)", s))
+    if cps and not cps & ZONES_OK:
+        return f"code postal {', '.join(sorted(cps))}"
+    if VILLES_HORS_ZONE.search(url) or re.search(r"a-la-vente|/vente", url):
+        return "hors Paris ou vente"
+    return None
+
+
+def completer_bateau(fetcher, url: str, resume: str, mode: str):
+    try:
+        fiche = fetcher.http(url) if mode == "http" else fetcher.browser(url, 1500)
+    except Exception as e:  # noqa: BLE001
+        print(f"   fiche illisible {url[:80]} : {str(e)[:80]}")
+        return resume, "lieu non vérifié"
+    page = BeautifulSoup(fiche, "html.parser")
+    titres = " | ".join(x.get_text(" ", strip=True) for x in page.find_all(["h1", "title"])[:3])
+    cp = lieu_fiche(fiche)
+    if cp and cp not in ZONES_OK:
+        return resume, f"hors Paris, {cp}"
+    if not cp and not lieu_bateau(url, f"{resume} | {titres}"):
+        return resume, "aucune preuve que ce soit à Paris"
+    corps = page.get_text(" ")
+    if re.search(r"actuellement lou[ée]|bien (?:déjà )?lou[ée]\b|n'est plus disponible", corps, re.I):
+        return resume, "déjà loué"
+    if price_of(resume) is None:
+        loyer = loyer_fiche(corps)
+        if loyer and loyer > GLOBAL_MAX_PRICE:
+            return resume, f"loyer {loyer:.0f} €"
+        resume = f"{resume or titres[:80]} · " + (f"{loyer:.0f} €" if loyer else "loyer non indiqué")
+    return resume, None
+
+
+def refus_liste(url: str, resume, site: dict):
+    if site.get("bateau"):
+        return refus_bateau(url, resume)
+    return hors_criteres(url, resume, site.get("paris_only", False))
+
+
+def verifier(fetcher, url: str, resume: str, mode: str, site: dict):
+    if site.get("bateau"):
+        return completer_bateau(fetcher, url, resume, mode)
+    if a_verifier(url, resume, site):
+        return completer(fetcher, url, resume, mode, site.get("verifier_lieu", False))
+    return resume, None
+
+
 def hors_horaires() -> bool:
     """Vrai si on est en dehors de lun-sam 8h-21h, heure de Paris."""
     from datetime import datetime
@@ -488,12 +552,12 @@ def run() -> int:
             if DEBUG:
                 print(f"\n== {key} ({mode}) : {len(links)} liens d'annonces")
                 for l in links[:40]:
-                    raison = hors_criteres(l, summaries.get(l), site.get("paris_only", False))
+                    raison = refus_liste(l, summaries.get(l), site)
                     print(f"   {'rejet : ' + raison if raison else 'GARDE'} | {l}  [{summaries.get(l, '')}]")
                 if filtre:
                     for l in links:
-                        if not hors_criteres(l, summaries.get(l), site.get("paris_only", False)):
-                            print("   FICHE", l[:110], completer(fetcher, l, summaries.get(l) or "", mode, site.get("verifier_lieu", False)))
+                        if not refus_liste(l, summaries.get(l), site):
+                            print("   FICHE", l[:110], verifier(fetcher, l, summaries.get(l) or "", mode, site))
                     page = BeautifulSoup(html, "html.parser")
                     print(f"   PAGE {page.title} {re.sub(r'\s+', ' ', (page.body or page).get_text(' '))[:1800]}")
                     for a in page.find_all("a", href=True):
@@ -517,11 +581,10 @@ def run() -> int:
 
             new = [l for l in new if l not in ailleurs]
             if first_time:
-                gardes = [l for l in links if l not in ailleurs and not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
+                gardes = [l for l in links if l not in ailleurs and not refus_liste(l, summaries.get(l), site)]
                 for l in gardes:
                     resume, refus = summaries.get(l) or "", None
-                    if a_verifier(l, resume, site):
-                        resume, refus = completer(fetcher, l, resume, mode, site.get("verifier_lieu", False))
+                    resume, refus = verifier(fetcher, l, resume, mode, site)
                     if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
                         seen[key] = [x for x in seen[key] if x != l]
                     if not refus:
@@ -533,7 +596,7 @@ def run() -> int:
                 continue
 
             avant = len(new)
-            new = [l for l in new if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
+            new = [l for l in new if not refus_liste(l, summaries.get(l), site)]
             if len(new) < avant:
                 print(f"{key}: {avant - len(new)} annonce(s) hors critères globaux")
             if not new:
@@ -554,8 +617,7 @@ def run() -> int:
             else:
                 for l in new:
                     resume = summaries.get(l) or ""
-                    if a_verifier(l, resume, site):
-                        resume, refus = completer(fetcher, l, resume, mode, site.get("verifier_lieu", False))
+                    resume, refus = verifier(fetcher, l, resume, mode, site)
                         if refus:
                             if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
                                 seen[key] = [x for x in seen[key] if x != l]
@@ -564,6 +626,8 @@ def run() -> int:
                     surface = surface_utile(resume)
                     grand = surface is not None and surface >= SURFACE_CONFORT
                     titre = f"{'🐈 Grand studio' if grand else '🏠 Studio'} {f'{surface:g} m² ' if surface else ''}· {key}"
+                    if site.get("bateau"):
+                        titre = f"⚓ Péniche {f'{surface:g} m² ' if surface else ''}· {key}"
                     message = f"{resume}\n{l}" if resume else l
                     notify(titre, message, click=l, tags=["house"], priority=4 if grand else 3 if surface is None else 2)
             time.sleep(1)

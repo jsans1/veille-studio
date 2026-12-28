@@ -6,6 +6,7 @@
 #   keep_query : true si l'adresse d'une annonce dépend de ce qui suit le "?"
 #   paris_only : true pour rejeter les annonces qui ne mentionnent pas Paris (agences qui couvrent aussi la banlieue)
 #   verifier_lieu : true si la liste n'indique pas la ville : le code postal est lu dans le titre de la fiche
+#   bateau : true pour les péniches (Paris, même loyer maximum, sans minimum de surface)
 # Pour retirer une page : supprime son bloc. Pour en ajouter une : copie un bloc.
 
 sites:
@@ -186,3 +187,20 @@ sites:
   paris_only: true
   pattern: /(property|propriete|bien|biens|annonce)/[^/]+
   prix_obligatoire: true
+- name: River Coach péniches
+  url: https://rivercoach.com/fr/locations
+  pattern: /propriete/location
+  bateau: true
+- name: 21e Arrondissement péniches
+  url: https://21arrondissement.fr/louer-peniche-habitable/
+  pattern: ^/[^/]+/[^/]+
+  bateau: true
+  exclude: categorie|a-la-vente|/page/|bateau-bureau|/wp-|https:|/tag/|/author/
+- name: Lodgis péniches
+  url: https://www.lodgis.com/fr/paris,location-meublee/location-peniche-meuble-paris_16604.cat.html
+  pattern: /LPA\d+[^/]*(peniche|bateau)
+  bateau: true
+- name: Paris Attitude péniches
+  url: https://www.parisattitude.com/fr/location-peniches-paris.aspx
+  pattern: /louer-appartement/[^/]*(p%C3%A9niche|péniche|peniche|bateau|house-?boat)
+  bateau: true

@@ -29,6 +29,7 @@ Minimum 20 m², surface au sol comprise (`SURFACE_CONFORT`) : les plus petits so
 5. Ensuite, tout tourne seul.
 
 ## Au quotidien
+- ⚓ Péniche : bateaux-logements à louer à Paris, 900 € maximum, sans minimum de surface (sites marqués `bateau: true`).
 - Sans code postal ou arrondissement parisien confirmé, une annonce n'est jamais envoyée.
 - Chaque notification contient le lien de l'annonce : touche-la pour l'ouvrir.
 - Si une page tombe en panne 3 fois de suite, tu reçois « Page en panne » avec le nom de la page.
