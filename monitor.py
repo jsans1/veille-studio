@@ -251,12 +251,24 @@ def save_state(state: dict) -> None:
         json.dump(state, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
+def nuit() -> bool:
+    """Vrai entre 21h et 8h, heure de Paris."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return not (8 <= datetime.now(ZoneInfo("Europe/Paris")).hour < 21)
+
+
 def notify(title: str, message: str, click: str | None = None, tags=None, priority=3) -> None:
     topic = os.environ.get("NTFY_TOPIC")
     server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
     if DEBUG or not topic:
         print(f"[notif simulée] {title} | {message} | {click or ''}")
         return
+    if nuit():
+        print(f"[nuit, non envoyée] {title}")
+        return
+    # Priorité 3 au plus : 4 et 5 peuvent passer outre le mode Ne pas déranger de l'iPhone
+    priority = min(priority, 3)
     payload = {"topic": topic, "title": title, "message": message,
                "priority": priority, "tags": tags or []}
     if click:
@@ -353,11 +365,11 @@ def completer(fetcher, url: str, resume: str, mode: str):
 
 
 def hors_horaires() -> bool:
-    """Vrai si on est en dehors de lun-sam 7h-21h, heure de Paris."""
+    """Vrai si on est en dehors de lun-sam 8h-21h, heure de Paris."""
     from datetime import datetime
     from zoneinfo import ZoneInfo
     now = datetime.now(ZoneInfo("Europe/Paris"))
-    return now.weekday() == 6 or not (7 <= now.hour < 21)
+    return now.weekday() == 6 or not (8 <= now.hour < 21)
 
 
 def run() -> int:
@@ -366,8 +378,10 @@ def run() -> int:
         return 0
     # GitHub lance parfois les tâches programmées avec des heures de retard :
     # on ne vérifie (et ne notifie) que pendant les horaires voulus.
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hors_horaires():
-        print("Hors horaires (lun-sam 7h-21h, Paris) : passage ignoré.")
+    # La nuit, aucun passage normal, même lancé de l'extérieur : les nouveautés attendent le matin.
+    if (os.environ.get("GITHUB_EVENT_NAME") == "schedule" and hors_horaires()) or \
+            (nuit() and not DEBUG and os.environ.get("TEST_NOTIF") != "1"):
+        print("Hors horaires (lun-sam 8h-21h, Paris) : passage ignoré.")
         return 0
 
     if os.environ.get("TEST_NOTIF") == "1":
