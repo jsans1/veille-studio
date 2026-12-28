@@ -618,11 +618,11 @@ def run() -> int:
                 for l in new:
                     resume = summaries.get(l) or ""
                     resume, refus = verifier(fetcher, l, resume, mode, site)
-                        if refus:
-                            if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
-                                seen[key] = [x for x in seen[key] if x != l]
-                            print(f"   écartée après lecture de la fiche ({refus}) : {l[:100]}")
-                            continue
+                    if refus:
+                        if (refus == "déjà loué" and relocation) or refus == "lieu non vérifié":
+                            seen[key] = [x for x in seen[key] if x != l]
+                        print(f"   écartée après lecture de la fiche ({refus}) : {l[:100]}")
+                        continue
                     surface = surface_utile(resume)
                     grand = surface is not None and surface >= SURFACE_CONFORT
                     titre = f"{'🐈 Grand studio' if grand else '🏠 Studio'} {f'{surface:g} m² ' if surface else ''}· {key}"
