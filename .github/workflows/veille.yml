@@ -1,11 +1,11 @@
 name: Veille studio
 
 on:
-  # schedule désactivé (veille en pause depuis le 9 décembre 2026)
-  # schedule:
+  schedule:
     # Heures en UTC, plage large pour couvrir l'heure d'hiver et d'été.
     # Le script ignore lui-même tout passage hors lun-sam 7h-21h heure de Paris.
-  #    - cron: "*/20 5-20 * * 1-6"
+    # Minutes décalées : GitHub retarde ou saute surtout les départs à l'heure pile.
+    - cron: "7,27,47 5-20 * * 1-6"
   workflow_dispatch:
     inputs:
       mode:

@@ -58,7 +58,12 @@ def _summarize(text: str) -> str:
     typ = re.search(r"\b(studio|appartement|appart|t\d|f\d|\d+\s*pi[eè]ces?|chambre|maison|duplex|loft)\b", t, re.I)
     if typ:
         parts.append(typ.group(0).strip().capitalize())
-    surf = re.search(r"(\d+(?:[.,]\d+)?)\s?m(²|2)\b", t, re.I)
+    pieces = re.search(r"\b(\d+)\s*pi[eè]ces?\b", t, re.I)
+    if pieces and not (typ and "pi" in typ.group(0).lower()):
+        parts.append(f"{pieces.group(1)} pièce{'s' if int(pieces.group(1)) > 1 else ''}")
+    if re.search(r"\ben colocation\b", t, re.I):
+        parts.append("en colocation")
+    surf = re.search(r"(\d+(?:[.,]\d+)?)\s?m(²|2)(?!\w)", t, re.I)
     if surf:
         parts.append(f"{surf.group(1)} m²")
     price = re.search(r"(?<![\w.,])(\d{1,2}[ .]?\d{3}|\d{3})(?:[.,]\d{1,2})?\s?(€|euros?\b)", t, re.I)
@@ -78,14 +83,18 @@ def price_of(summary: str):
     return float(re.sub(r"[ .]", "", mt.group(1))) if mt else None
 
 
-# Critères globaux (resserrés le 2 décembre 2026)
-GLOBAL_MAX_PRICE = 750
-GLOBAL_MIN_SURFACE = 28
-ZONES_OK = {f"750{i:02d}" for i in range(1, 21)} | {"75116", "93400", "92110"}
+# Critères globaux (28 décembre 2026 : studio à Paris, 900 € maximum)
+GLOBAL_MAX_PRICE = 900
+GLOBAL_MIN_SURFACE = 9  # minimum légal d'un logement décent
+ZONES_OK = {f"750{i:02d}" for i in range(1, 21)} | {"75116"}
 ARRONDISSEMENTS_OK = set(range(1, 21))
+PLUSIEURS_PIECES = re.compile(
+    r"(?<![\d.,])([2-9]|1\d)[\s_-]*pi[eè]ces?\b|\b[TF][2-9]\b|\b(deux|trois|quatre|cinq)[\s_-]pi[eè]ces?\b", re.I)
+LOGEMENT = re.compile(r"studio|appart|pi[eè]ce|duplex|loft|\b[tf]1\b", re.I)
+PAS_LOGEMENT = re.compile(r"parking|stationnement|garage|\bbox\b|\bcave\b|bureau|commerce|commercial|\blocal\b", re.I)
 VILLES_HORS_ZONE = re.compile(
-    r"((?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
-    r"drancy|stains|bobigny|montreuil|bagnolet|ivry|montrouge|bagneux|clichy-sous-bois|"
+    r"(saint-ouen|st-ouen|clichy|courbevoie|(?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
+    r"drancy|stains|bobigny|montreuil|bagnolet|ivry|montrouge|bagneux|la-garenne|"
     r"la-courneuve|epinay|argenteuil|colombes|levallois|neuilly|chatillon|vitry)", re.I)
 
 
@@ -99,6 +108,14 @@ def hors_criteres(url: str, summary: str):
     if surf and float(surf.group(1).replace(",", ".")) < GLOBAL_MIN_SURFACE:
         return f"surface {surf.group(1)} m²"
     texte = f"{s} {url}"
+    chemin = urlparse(url).path
+    pieces = PLUSIEURS_PIECES.search(s) or PLUSIEURS_PIECES.search(chemin)
+    if pieces:
+        return f"pas un studio ({pieces.group(0)})"
+    if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
+        return "colocation"
+    if PAS_LOGEMENT.search(f"{s} {chemin}") and not LOGEMENT.search(f"{s} {chemin}"):
+        return "pas un logement"
     cps = set(re.findall(r"(?<!\d)((?:75|92|93|94|95)\d{3})(?!\d)", texte))
     cps |= set(re.findall(r"\(((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\)|\b((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\b(?= ?[A-Za-zÀ-ÿ])", s) and
                [a or b for a, b in re.findall(r"\(((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\)|\b((?:0[1-9]|[1-8]\d|9[0-5])\d{3})\b(?= ?[A-Za-zÀ-ÿ])", s)])
@@ -259,7 +276,7 @@ def hors_horaires() -> bool:
 
 
 def run() -> int:
-    if os.path.exists("PAUSE") and os.environ.get("MODE", "normal") == "normal":
+    if os.path.exists("PAUSE") and not DEBUG and os.environ.get("TEST_NOTIF") != "1":
         print("Veille en pause (fichier PAUSE présent).")
         return 0
     # GitHub lance parfois les tâches programmées avec des heures de retard :
@@ -286,6 +303,7 @@ def run() -> int:
     fetcher = Fetcher()
     errors = 0
 
+    deja_en_ligne = []  # annonces déjà présentes à la première visite d'une page
     try:
         deja_vus = set()
         for site in sites:
@@ -340,8 +358,9 @@ def run() -> int:
 
             if DEBUG:
                 print(f"\n== {key} ({mode}) : {len(links)} liens d'annonces")
-                for l in links[:6]:
-                    print(f"   {l}  [{summaries.get(l, '')}]")
+                for l in links[:40]:
+                    raison = hors_criteres(l, summaries.get(l))
+                    print(f"   {'rejet : ' + raison if raison else 'GARDE'} | {l}  [{summaries.get(l, '')}]")
                 continue
 
             previous = set(seen.get(key, []))
@@ -352,7 +371,9 @@ def run() -> int:
             seen[key] = sorted(previous | set(links))[-500:]
 
             if first_time:
-                print(f"{key}: première passe, {len(links)} liens mémorisés sans notification")
+                gardes = [l for l in links if not hors_criteres(l, summaries.get(l))]
+                deja_en_ligne += [(key, l, summaries.get(l) or "") for l in gardes]
+                print(f"{key}: première passe, {len(links)} liens mémorisés, {len(gardes)} dans les critères")
                 continue
             if not new:
                 print(f"{key}: rien de nouveau")
@@ -385,6 +406,13 @@ def run() -> int:
             time.sleep(1)
     finally:
         fetcher.close()
+
+    if deja_en_ligne:
+        # Plusieurs messages courts : ntfy transforme les textes de plus de 4 ko en pièce jointe
+        for i in range(0, len(deja_en_ligne), 10):
+            lot = deja_en_ligne[i:i + 10]
+            notify(f"Déjà en ligne : annonces {i + 1} à {i + len(lot)} sur {len(deja_en_ligne)}",
+                   "\n\n".join(f"{k} : {r[:90]}\n{l}" for k, l, r in lot), tags=["house"])
 
     if not DEBUG:
         save_state(state)
