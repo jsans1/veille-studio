@@ -93,9 +93,18 @@ PLUSIEURS_PIECES = re.compile(
 LOGEMENT = re.compile(r"studio|appart|pi[eè]ce|duplex|loft|\b[tf]1\b", re.I)
 PAS_LOGEMENT = re.compile(r"parking|stationnement|garage|\bbox\b|\bcave\b|bureau|commerce|commercial|\blocal\b", re.I)
 VILLES_HORS_ZONE = re.compile(
-    r"(saint-ouen|st-ouen|clichy|courbevoie|(?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
+    r"(vincennes|champigny|saint-mande|saint-maur|charenton|maisons-alfort|alfortville|creteil|nogent|fontenay|"
+    r"joinville|gentilly|arcueil|cachan|malakoff|vanves|issy|boulogne|sevres|saint-cloud|suresnes|puteaux|nanterre|"
+    r"rueil|bois-colombes|villeneuve|les-lilas|pre-saint-gervais|romainville|noisy|rosny|bondy|saint-ouen|st-ouen|clichy|courbevoie|(?<!seine-)saint-denis|st-denis|aubervilliers|pantin|asnieres|gennevilliers|villejuif|kremlin|"
     r"drancy|stains|bobigny|montreuil|bagnolet|ivry|montrouge|bagneux|la-garenne|"
     r"la-courneuve|epinay|argenteuil|colombes|levallois|neuilly|chatillon|vitry)", re.I)
+
+
+PREUVE_PARIS = re.compile(r"(?<!\d)75(0[012]\d|116)(?!\d)|paris[\s_-]*\(?(0?[1-9]|1\d|20)\b", re.I)
+
+
+def lieu_connu(url: str, summary: str) -> bool:
+    return bool(PREUVE_PARIS.search(f"{summary or ''} {url}"))
 
 
 def hors_criteres(url: str, summary: str):
@@ -114,6 +123,8 @@ def hors_criteres(url: str, summary: str):
         return f"pas un studio ({pieces.group(0)})"
     if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
         return "colocation"
+    if prix and prix < 250 and not LOGEMENT.search(f"{s} {chemin}"):
+        return "sans doute un parking"
     if PAS_LOGEMENT.search(f"{s} {chemin}") and not LOGEMENT.search(f"{s} {chemin}"):
         return "pas un logement"
     cps = set(re.findall(r"(?<!\d)((?:75|92|93|94|95)\d{3})(?!\d)", texte))
@@ -300,6 +311,9 @@ def run() -> int:
     seen = state.setdefault("seen", {})
     fails = state.setdefault("fails", {})
     counts = state.setdefault("counts", {})
+    filtre = os.environ.get("SITE_FILTRE")
+    if DEBUG and filtre:
+        sites = [s for s in sites if re.search(filtre, s["name"], re.I)]
     fetcher = Fetcher()
     errors = 0
 
@@ -361,6 +375,12 @@ def run() -> int:
                 for l in links[:40]:
                     raison = hors_criteres(l, summaries.get(l))
                     print(f"   {'rejet : ' + raison if raison else 'GARDE'} | {l}  [{summaries.get(l, '')}]")
+                if filtre:
+                    page = BeautifulSoup(html, "html.parser")
+                    print(f"   PAGE {page.title} {re.sub(r'\s+', ' ', (page.body or page).get_text(' '))[:1800]}")
+                    for a in page.find_all("a", href=True):
+                        if re.search(r"\d{4,}|locat|annonce", a["href"]):
+                            print("   LIEN", a["href"][:150], "|", a.get_text(" ", strip=True)[:100])
                 continue
 
             previous = set(seen.get(key, []))
@@ -409,10 +429,10 @@ def run() -> int:
 
     if deja_en_ligne:
         # Plusieurs messages courts : ntfy transforme les textes de plus de 4 ko en pièce jointe
-        for i in range(0, len(deja_en_ligne), 10):
-            lot = deja_en_ligne[i:i + 10]
+        for i in range(0, len(deja_en_ligne), 15):
+            lot = deja_en_ligne[i:i + 15]
             notify(f"Déjà en ligne : annonces {i + 1} à {i + len(lot)} sur {len(deja_en_ligne)}",
-                   "\n\n".join(f"{k} : {r[:90]}\n{l}" for k, l, r in lot), tags=["house"])
+                   "\n\n".join(f"{k} : {r[:90]}\n{l}" for k, l, r in lot), tags=["house"], priority=2)
 
     if not DEBUG:
         save_state(state)

@@ -169,9 +169,3 @@ sites:
 - name: Inli Paris
   url: https://www.inli.fr/locations/offres/paris_d:75/
   pattern: /location-(appartement|maison)-
-- name: Foncia
-  url: https://fr.foncia.com/location/paris-75/appartement--studio?prix=--900
-  pattern: /location/paris-[^?]*\d{5,}
-- name: PAP
-  url: https://www.pap.fr/annonce/location-appartement-studio-paris-75-g439-jusqu-a-900-euros
-  pattern: /annonces/[^/]*r\d+

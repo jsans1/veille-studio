@@ -13,6 +13,10 @@ on:
         type: choice
         options: [normal, test, notif]
         default: normal
+      site:
+        description: "mode test seulement : ne vérifier que les pages dont le nom contient ce texte"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -51,6 +55,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DEBUG: ${{ inputs.mode == 'test' && '1' || '' }}
+          SITE_FILTRE: ${{ inputs.site }}
           TEST_NOTIF: ${{ inputs.mode == 'notif' && '1' || '' }}
         run: python monitor.py
 
