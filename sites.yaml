@@ -4,6 +4,7 @@
 #   mode    : browser (défaut, pour les sites en JavaScript) ou http (plus rapide)
 #   pattern : expression qui reconnaît un lien d'annonce (défaut : un identifiant de 4 chiffres ou plus)
 #   keep_query : true si l'adresse d'une annonce dépend de ce qui suit le "?"
+#   paris_only : true pour rejeter les annonces qui ne mentionnent pas Paris (agences qui couvrent aussi la banlieue)
 # Pour retirer une page : supprime son bloc. Pour en ajouter une : copie un bloc.
 
 sites:
@@ -96,34 +97,34 @@ sites:
 - name: ERA
   url: https://www.eraimmobilier.com/louer/Paris%20%28Toute%20la%20ville%29-c36743?page=1&prix_to=900&display=list
   exclude: /louer/[^/]*-c\d+
+  paris_only: true
 - name: Moriss Immobilier
   url: https://www.morissimmobilier.com/louer-appartements/?type=Appartement&surface=&nb-bedrooms=&budget=900
   pattern: /biens/
+  paris_only: true
 - name: L'Adresse
   url: https://www.ladresse.com/recherche/location/tous-types/paris-75000?filtres=budget_max=900
   pattern: /annonce/location/(appartement|studio)/paris-75
 - name: Sabimmo
   url: https://www.sabimmo.fr/catalog/advanced_search_result.php?action=update_search&search_id=&C_28_search=EGAL&C_28_type=UNIQUE&C_28=Location&C_28_tmp=Location&C_27_search=EGAL&C_27_type=TEXT&C_27=&C_65_search=CONTIENT&C_65_type=TEXT&C_65=&C_31_MAX=900&C_34_MIN=&C_34_search=COMPRIS&C_34_type=NUMBER&C_31_MIN=&C_31_search=COMPRIS&C_31_type=NUMBER&C_34_MAX=&C_33_search=COMPRIS&C_33_type=NUMBER&C_33_MIN=&C_33_MAX=&C_38_search=COMPRIS&C_38_type=NUMBER&C_38_MIN=&C_38_MAX=&C_36_MIN=&C_36_search=COMPRIS&C_36_type=NUMBER&C_36_MAX=&keywords=
   mode: http
-  pattern: /fiches/[^/]+/[^/]*paris[^/]*\.html
+  pattern: /fiches/
   exclude: (box|bureau|parking|local|commerce)
-- name: Immotop
-  url: https://www.immotop.fr/annonce-immobiliere/?location%5B%5D=paris-75001&location%5B%5D=paris-75002&location%5B%5D=paris-75003&location%5B%5D=paris-75004&location%5B%5D=paris-75005&location%5B%5D=paris-75006&location%5B%5D=paris-75007&location%5B%5D=paris-75008&location%5B%5D=paris-75009&location%5B%5D=paris-75010&location%5B%5D=paris-75011&location%5B%5D=paris-75012&location%5B%5D=paris-75013&location%5B%5D=paris-75014&location%5B%5D=paris-75015&location%5B%5D=paris-75016&location%5B%5D=paris-75017&location%5B%5D=paris-75018&location%5B%5D=paris-75019&location%5B%5D=paris-75020&status%5B%5D=louer&type%5B%5D=appartement
-  pattern: /annonces/
-- name: Clichy Immobilier
-  url: https://www.clichyimmobilier.fr/location/maison?prod.prod_type=house%2Cappt&prod.budget_rent_max=900
-  pattern: /location/[^/,]+,L
+  paris_only: true
 - name: Espace Carrez
   url: https://www.espacecarrez.com/location/appartement?prod.prod_type=appt&prod.budget_rent_max=900
   pattern: /location/[^/,]+,L
+  paris_only: true
 - name: AVL Immobilier
   url: https://www.avl-immobilier.com/annonces/transaction/Location.html
   mode: http
   pattern: /fiches/3-32-
   exclude: (parking|box|bureau|local)
+  paris_only: true
 - name: Agences 19
   url: https://agences19.fr/nos-annonces/?_bien_mandat=Location
   pattern: /bien/
+  paris_only: true
 - name: Agence du Faubourg
   url: https://www.agencedufaubourg.fr/louer/?typeBienLocation=255&surfaceBienLocation=&budgetLocationBien=&piecesBienLocation=&submitSearch=1
   exclude: (/assets/|\.pdf$|/index\.php$)
@@ -134,6 +135,7 @@ sites:
 - name: Oralia Paris
   url: https://oralia.fr/nos-annonces?locations=PARIS&price%5BminPrice%5D=&price%5BmaxPrice%5D=900&surface%5BminSurface%5D=&surface%5BmaxSurface%5D=&type=rental&from=filter
   exclude: nos-annonces
+  paris_only: true
 - name: CDC Habitat Paris
   url: https://www.cdc-habitat.fr/recherche/location/ile-de-france/paris?nbLoyerMax=900&nbPiece[]=1
   exclude: (?i)/recherche/
@@ -141,6 +143,7 @@ sites:
 - name: Century 21
   url: https://www.century21.fr/annonces/f/location-appartement/v-paris/s-0-/st-0-/b-0-900/
   pattern: /trouver_logement/detail/
+  paris_only: true
 - name: ParuVendu
   url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=900
   pattern: /immobilier/location/[a-z-]+/\d+A1K
@@ -149,23 +152,21 @@ sites:
   mode: http
   pattern: /\d+-[^/]+\.html$
   exclude: /\d+-parking\.html|maison
+  paris_only: true
 - name: Guy Hoquet Paris
   url: https://www.guy-hoquet.com/recherche/location?ville=Paris&cp=75018
   pattern: /location/appartement-[^/]*-75\d\d\d-
   wait: 5000
 - name: Sergic
   url: https://www.sergic.com/rechercher-un-bien/?type=location&budget=0-900&city=Paris
-  exclude: rechercher-un-bien
+  paris_only: true
+  pattern: /rechercher-un-bien/annonces/
 - name: Parisloc
   url: https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&localisation=&TYPE_BIEN=appartement&PRIX_MIN=&PRIX_MAX=900&SURFACE_MIN=&SURFACE_MAX=&submit=Rechercher
   mode: http
   pattern: pl_liste\.pl\?.*NUM=
   keep_query: true
-- name: FA2I
-  url: https://www.fa2i.fr/catalog/advanced_search_result.php?action=update_search&search_id=&C_28_search=EGAL&C_28_type=UNIQUE&C_28=Location&C_28_tmp=Location&C_65_search=CONTIENT&C_65_type=TEXT&C_65=&C_27_search=EGAL&C_27_type=TEXT&C_27=1&C_27_tmp=1&C_34_MIN=&C_34_search=COMPRIS&C_34_type=NUMBER&C_31_MAX=900&C_31_search=COMPRIS&C_31_type=NUMBER&keywords=&C_34_MAX=&C_31_MIN=&C_33_search=COMPRIS&C_33_type=NUMBER&C_33_MIN=&C_38_search=COMPRIS&C_38_type=NUMBER&C_38_MIN=
-  mode: http
-  pattern: /fiches/|product_info|fiche
-  keep_query: true
+  paris_only: true
 - name: Inli Paris
   url: https://www.inli.fr/locations/offres/paris_d:75/
   pattern: /location-(appartement|maison)-

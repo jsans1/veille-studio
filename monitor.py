@@ -107,7 +107,7 @@ def lieu_connu(url: str, summary: str) -> bool:
     return bool(PREUVE_PARIS.search(f"{summary or ''} {url}"))
 
 
-def hors_criteres(url: str, summary: str):
+def hors_criteres(url: str, summary: str, paris_only: bool = False):
     """Renvoie la raison du rejet, ou None si l'annonce peut être notifiée."""
     s = summary or ""
     prix = price_of(s)
@@ -137,6 +137,8 @@ def hors_criteres(url: str, summary: str):
         return f"Paris {arr.group(1)}e"
     if VILLES_HORS_ZONE.search(url):
         return "ville hors zone"
+    if paris_only and not lieu_connu(url, s):
+        return "aucune mention de Paris"
     return None
 
 
@@ -373,7 +375,7 @@ def run() -> int:
             if DEBUG:
                 print(f"\n== {key} ({mode}) : {len(links)} liens d'annonces")
                 for l in links[:40]:
-                    raison = hors_criteres(l, summaries.get(l))
+                    raison = hors_criteres(l, summaries.get(l), site.get("paris_only", False))
                     print(f"   {'rejet : ' + raison if raison else 'GARDE'} | {l}  [{summaries.get(l, '')}]")
                 if filtre:
                     page = BeautifulSoup(html, "html.parser")
@@ -391,7 +393,7 @@ def run() -> int:
             seen[key] = sorted(previous | set(links))[-500:]
 
             if first_time:
-                gardes = [l for l in links if not hors_criteres(l, summaries.get(l))]
+                gardes = [l for l in links if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
                 deja_en_ligne += [(key, l, summaries.get(l) or "") for l in gardes]
                 print(f"{key}: première passe, {len(links)} liens mémorisés, {len(gardes)} dans les critères")
                 continue
@@ -400,7 +402,7 @@ def run() -> int:
                 continue
 
             avant = len(new)
-            new = [l for l in new if not hors_criteres(l, summaries.get(l))]
+            new = [l for l in new if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
             if len(new) < avant:
                 print(f"{key}: {avant - len(new)} annonce(s) hors critères globaux")
             if not new:
