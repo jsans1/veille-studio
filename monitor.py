@@ -60,6 +60,13 @@ def surface_au_sol(texte: str):
     return max((float(v.replace(",", ".")) for v in vals), default=None)
 
 
+def loyer_fiche(texte: str):
+    """Loyer mensuel lu sur la fiche complète, quand la liste ne l'indique pas."""
+    t = re.sub(r"[\s\u00a0\u202f]+", " ", texte)
+    mt = re.search(r"(?<![\d.,])(\d{1,2}[ .]?\d{3}|\d{3})(?:[.,]\d{1,2})? ?€ ?(?:cc\b|charges comprises|/ ?mois|par mois|mensuel)", t, re.I)
+    return float(re.sub(r"[ .]", "", mt.group(1))) if mt else None
+
+
 def surface_utile(summary: str):
     vals = re.findall(r"(\d+(?:[.,]\d+)?) m²", summary or "")
     return max((float(v.replace(",", ".")) for v in vals), default=None)
@@ -95,6 +102,10 @@ def _summarize(text: str) -> str:
         re.search(r"(?:\((?:0[1-9]|[1-8]\d|9[0-5])\d{3}\)|\b(?:0[1-9]|[1-8]\d|9[0-5])\d{3}\b(?= ?[A-Za-zÀ-ÿ]))[^|€\d]{0,40}", t)
     if place:
         parts.append(place.group(0).strip(" -,|"))
+    else:
+        arr = re.search(r"\bParis (\d{1,2}) ?(?:er|e|[eè]me)\b", t, re.I)
+        if arr:
+            parts.append(arr.group(0))
     if len(parts) >= 2:
         return " · ".join(parts)
     return t[:140]
@@ -144,6 +155,8 @@ def hors_criteres(url: str, summary: str, paris_only: bool = False):
     pieces = PLUSIEURS_PIECES.search(s) or PLUSIEURS_PIECES.search(chemin)
     if pieces:
         return f"pas un studio ({pieces.group(0)})"
+    if re.search(r"/(vente|achat|acheter)/", chemin, re.I):
+        return "vente"
     if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
         return "colocation"
     if prix and prix < 250 and not LOGEMENT.search(f"{s} {chemin}"):
@@ -447,11 +460,20 @@ def run() -> int:
                 for l in new:
                     resume = summaries.get(l) or ""
                     surface = surface_utile(resume)
-                    if not surface or surface < SURFACE_CONFORT:
+                    if not surface or surface < SURFACE_CONFORT or price_of(resume) is None:
                         # La fiche complète précise parfois une surface au sol plus grande
                         try:
                             fiche = fetcher.http(l) if mode == "http" else fetcher.browser(l, 1500)
                             corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
+                            if price_of(resume) is None:
+                                loyer = loyer_fiche(corps)
+                                if loyer and loyer > GLOBAL_MAX_PRICE:
+                                    print(f"   écartée après lecture de la fiche, loyer {loyer:.0f} € : {l[:90]}")
+                                    continue
+                                resume += f" · {loyer:.0f} €" if loyer else " · loyer non indiqué"
+                            if re.search(r"actuellement lou[ée]", corps, re.I):
+                                print(f"   écartée, déjà louée : {l[:90]}")
+                                continue
                             sol = surface_au_sol(corps)
                             if sol and sol > (surface or 0):
                                 resume += f" · {sol:g} m² au sol"
@@ -472,7 +494,7 @@ def run() -> int:
         for i in range(0, len(deja_en_ligne), 15):
             lot = deja_en_ligne[i:i + 15]
             notify(f"Déjà en ligne : annonces {i + 1} à {i + len(lot)} sur {len(deja_en_ligne)}",
-                   "\n\n".join(f"{k} : {r[:90]}\n{l}" for k, l, r in lot), tags=["house"], priority=2)
+                   "\n\n".join(f"{k} : {r[:90]}{'' if price_of(r) else ' · loyer non indiqué'}\n{l}" for k, l, r in lot), tags=["house"], priority=2)
 
     if not DEBUG:
         save_state(state)
