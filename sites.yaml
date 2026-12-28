@@ -182,10 +182,6 @@ sites:
   url: https://www.auburtin-immo.com/location/1
   paris_only: true
   pattern: /location/\d+-[^/]+/
-- name: Gestion Locative Plus
-  url: https://www.gestionlocative-plus.fr/devenez-locataire
-  paris_only: true
-  pattern: /location-appartement[^/]*\d+
 - name: Paris-Housing
   url: https://www.paris-housing.com/fr/annonces/location/paris/studio
   paris_only: true

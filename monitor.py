@@ -76,6 +76,8 @@ def _summarize(text: str) -> str:
     """Résume le texte d'une carte d'annonce : type · surface · prix · lieu."""
     t = re.sub(r"[\s\u00a0\u202f]+", " ", text).strip()
     parts = []
+    if re.search(r"\b(appartement|studio|bien|déjà|actuellement) lou[ée]\b(?! (?:non )?(?:meubl|vide|nu\b))", t, re.I):
+        parts.append("déjà loué")
     typ = re.search(r"\b(studio|appartement|appart|t\d|f\d|\d+\s*pi[eè]ces?|chambre|maison|duplex|loft)\b", t, re.I)
     if typ:
         parts.append(typ.group(0).strip().capitalize())
@@ -134,7 +136,7 @@ VILLES_HORS_ZONE = re.compile(
     r"la-courneuve|epinay|argenteuil|colombes|levallois|neuilly|chatillon|vitry)", re.I)
 
 
-PREUVE_PARIS = re.compile(r"(?<!\d)75(0[012]\d|116)(?!\d)|paris[\s_-]*\(?(0?[1-9]|1\d|20)\b", re.I)
+PREUVE_PARIS = re.compile(r"(?<!\d)75(0[012]\d|116)(?!\d)|paris[\s_-]*\(?(0?[1-9]|1\d|20)(?!\d)", re.I)
 
 
 def lieu_connu(url: str, summary: str) -> bool:
@@ -159,6 +161,8 @@ def hors_criteres(url: str, summary: str, paris_only: bool = False):
         return "vente"
     if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
         return "colocation"
+    if "déjà loué" in s:
+        return "déjà loué"
     if prix and prix < 250 and not LOGEMENT.search(f"{s} {chemin}"):
         return "sans doute un parking"
     if PAS_LOGEMENT.search(f"{s} {chemin}") and not LOGEMENT.search(f"{s} {chemin}"):
@@ -316,6 +320,28 @@ class Fetcher:
 
 # ---------------------------------------------------------------- programme
 
+def completer(fetcher, url: str, resume: str, mode: str):
+    """Lit la fiche complète : loyer manquant, bien déjà loué, surface au sol. Renvoie (résumé, refus)."""
+    try:
+        fiche = fetcher.http(url) if mode == "http" else fetcher.browser(url, 1500)
+    except Exception as e:  # noqa: BLE001 - simple bonus, on notifie quand même
+        print(f"   fiche illisible {url[:80]} : {str(e)[:80]}")
+        return resume, None
+    corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
+    if re.search(r"actuellement lou[ée]|bien (?:déjà )?lou[ée]\b|n'est plus disponible", corps, re.I):
+        return resume, "déjà loué"
+    if price_of(resume) is None:
+        loyer = loyer_fiche(corps)
+        if loyer and loyer > GLOBAL_MAX_PRICE:
+            return resume, f"loyer {loyer:.0f} €"
+        if loyer:
+            resume += f" · {loyer:.0f} €"
+    sol = surface_au_sol(corps)
+    if sol and sol > (surface_utile(resume) or 0):
+        resume += f" · {sol:g} m² au sol"
+    return resume, None
+
+
 def hors_horaires() -> bool:
     """Vrai si on est en dehors de lun-sam 7h-21h, heure de Paris."""
     from datetime import datetime
@@ -414,6 +440,9 @@ def run() -> int:
                     raison = hors_criteres(l, summaries.get(l), site.get("paris_only", False))
                     print(f"   {'rejet : ' + raison if raison else 'GARDE'} | {l}  [{summaries.get(l, '')}]")
                 if filtre:
+                    for l in links:
+                        if not hors_criteres(l, summaries.get(l), site.get("paris_only", False)):
+                            print("   FICHE", l[:110], completer(fetcher, l, summaries.get(l) or "", mode))
                     page = BeautifulSoup(html, "html.parser")
                     print(f"   PAGE {page.title} {re.sub(r'\s+', ' ', (page.body or page).get_text(' '))[:1800]}")
                     for a in page.find_all("a", href=True):
@@ -430,7 +459,12 @@ def run() -> int:
 
             if first_time:
                 gardes = [l for l in links if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
-                deja_en_ligne += [(key, l, summaries.get(l) or "") for l in gardes]
+                for l in gardes:
+                    resume, refus = summaries.get(l) or "", None
+                    if price_of(resume) is None:
+                        resume, refus = completer(fetcher, l, resume, mode)
+                    if not refus:
+                        deja_en_ligne.append((key, l, resume))
                 print(f"{key}: première passe, {len(links)} liens mémorisés, {len(gardes)} dans les critères")
                 continue
             if not new:
@@ -459,27 +493,12 @@ def run() -> int:
             else:
                 for l in new:
                     resume = summaries.get(l) or ""
+                    if price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT:
+                        resume, refus = completer(fetcher, l, resume, mode)
+                        if refus:
+                            print(f"   écartée après lecture de la fiche ({refus}) : {l[:100]}")
+                            continue
                     surface = surface_utile(resume)
-                    if not surface or surface < SURFACE_CONFORT or price_of(resume) is None:
-                        # La fiche complète précise parfois une surface au sol plus grande
-                        try:
-                            fiche = fetcher.http(l) if mode == "http" else fetcher.browser(l, 1500)
-                            corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
-                            if price_of(resume) is None:
-                                loyer = loyer_fiche(corps)
-                                if loyer and loyer > GLOBAL_MAX_PRICE:
-                                    print(f"   écartée après lecture de la fiche, loyer {loyer:.0f} € : {l[:90]}")
-                                    continue
-                                resume += f" · {loyer:.0f} €" if loyer else " · loyer non indiqué"
-                            if re.search(r"actuellement lou[ée]", corps, re.I):
-                                print(f"   écartée, déjà louée : {l[:90]}")
-                                continue
-                            sol = surface_au_sol(corps)
-                            if sol and sol > (surface or 0):
-                                resume += f" · {sol:g} m² au sol"
-                                surface = sol
-                        except Exception as e:  # noqa: BLE001 - simple bonus, on notifie quand même
-                            print(f"   fiche illisible {l[:80]} : {str(e)[:80]}")
                     grand = surface is not None and surface >= SURFACE_CONFORT
                     titre = f"{'🐈 Grand studio' if grand else '🏠 Studio'} {f'{surface:g} m² ' if surface else ''}· {key}"
                     message = f"{resume}\n{l}" if resume else l

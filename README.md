@@ -1,8 +1,10 @@
 # Veille studio
 
-Vérifie toutes les 20 minutes (lundi-samedi, 7h-20h40) 40 pages d'annonces et envoie une notification sur ton téléphone dès qu'une nouvelle annonce apparaît.
+Vérifie toutes les 20 minutes (lundi-samedi, 7h-20h40) 46 pages d'annonces et envoie une notification sur ton téléphone dès qu'une nouvelle annonce apparaît.
 
 **Recherche actuelle (28 décembre 2026) : studio ou 1 pièce en location, Paris intra-muros uniquement, 900 € maximum.** Les critères sont en haut de `monitor.py` (section « Critères globaux »).
+
+À partir de 20 m² (surface au sol comprise), la notification est prioritaire (🐈 Grand studio). Les plus petits arrivent sans sonner.
 
 ## Installation (15 minutes)
 
