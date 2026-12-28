@@ -120,7 +120,7 @@ def price_of(summary: str):
 
 # Critères globaux (28 décembre 2026 : studio à Paris, 900 € maximum)
 GLOBAL_MAX_PRICE = 900
-SURFACE_CONFORT = 20  # deux chats : à partir de là, au sol compris, la notification est prioritaire
+SURFACE_CONFORT = 20  # minimum voulu, au sol compris ; en dessous, l'annonce est écartée après lecture de la fiche
 GLOBAL_MIN_SURFACE = 9  # minimum légal d'un logement décent
 ZONES_OK = {f"750{i:02d}" for i in range(1, 21)} | {"75116"}
 ARRONDISSEMENTS_OK = set(range(1, 21))
@@ -326,7 +326,8 @@ def completer(fetcher, url: str, resume: str, mode: str):
         fiche = fetcher.http(url) if mode == "http" else fetcher.browser(url, 1500)
     except Exception as e:  # noqa: BLE001 - simple bonus, on notifie quand même
         print(f"   fiche illisible {url[:80]} : {str(e)[:80]}")
-        return resume, None
+        petite = surface_utile(resume)
+        return resume, (f"trop petit, {petite:g} m²" if petite and petite < SURFACE_CONFORT else None)
     corps = BeautifulSoup(fiche, "html.parser").get_text(" ")
     if re.search(r"actuellement lou[ée]|bien (?:déjà )?lou[ée]\b|n'est plus disponible", corps, re.I):
         return resume, "déjà loué"
@@ -339,6 +340,15 @@ def completer(fetcher, url: str, resume: str, mode: str):
     sol = surface_au_sol(corps)
     if sol and sol > (surface_utile(resume) or 0):
         resume += f" · {sol:g} m² au sol"
+    if surface_utile(resume) is None:  # surface absente de la liste : on la cherche dans le titre de la fiche
+        page = BeautifulSoup(fiche, "html.parser")
+        titres = " | ".join(x.get_text(" ", strip=True) for x in page.find_all(["title", "h1"])[:3])
+        mt = re.search(r"(\d{1,3}(?:[.,]\d+)?) ?m(?:²|2)(?!\w)", re.sub(r"\s+", " ", titres))
+        if mt:
+            resume += f" · {mt.group(1)} m²"
+    surface = surface_utile(resume)
+    if surface is not None and surface < SURFACE_CONFORT:
+        return resume, f"trop petit, {surface:g} m²"
     return resume, None
 
 
@@ -452,6 +462,7 @@ def run() -> int:
 
             previous = set(seen.get(key, []))
             first_time = key not in seen
+            ailleurs = {u for k, v in seen.items() if k != key for u in v}  # même annonce déjà vue sur une autre page
             new = [l for l in links if l not in previous]
             # on garde aussi les anciens liens pour ne pas re-notifier une annonce
             # qui disparaît puis réapparaît dans la liste
@@ -463,11 +474,12 @@ def run() -> int:
             # Site qui laisse en ligne ses biens loués : on ne les mémorise pas, pour être prévenu s'ils se libèrent
             relocation = site.get("relocation", False)
 
+            new = [l for l in new if l not in ailleurs]
             if first_time:
-                gardes = [l for l in links if not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
+                gardes = [l for l in links if l not in ailleurs and not hors_criteres(l, summaries.get(l), site.get("paris_only", False))]
                 for l in gardes:
                     resume, refus = summaries.get(l) or "", None
-                    if price_of(resume) is None:
+                    if price_of(resume) is None or (surface_utile(resume) or 0) < SURFACE_CONFORT:
                         resume, refus = completer(fetcher, l, resume, mode)
                     if refus == "déjà loué" and relocation:
                         seen[key] = [x for x in seen[key] if x != l]

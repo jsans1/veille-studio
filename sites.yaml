@@ -11,6 +11,9 @@ sites:
 - name: Bienici Paris
   url: https://www.bienici.com/recherche/location/paris-75000/appartement/1-piece?prix-max=900&mode=liste&tri=publication-desc
   pattern: /annonce/location/paris
+- name: Bienici Paris 20 m² et plus
+  url: https://www.bienici.com/recherche/location/paris-75000/appartement/1-piece?prix-max=900&mode=liste&tri=publication-desc&surface-min=20
+  pattern: /annonce/location/paris
 - name: Laforet Paris 1
   url: https://www.laforet.com/ville/location-appartement-paris-75001
   pattern: /louer/paris-1/[^/]*-\d{6,}$
@@ -126,6 +129,9 @@ sites:
   paris_only: true
 - name: ParuVendu
   url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=900
+  pattern: /immobilier/location/[a-z-]+/\d+A1K
+- name: ParuVendu 20 m² et plus
+  url: https://www.paruvendu.fr/immobilier/recherche/location/appartement/?rechpv=1&ddlTri=dateMiseAJour&ddlOrd=desc&ddlFiltres=nofilter&prestige=0&perimLat=48.85885&perimLng=2.347&lol=9&tt=5&tb=tbApp%7CtbDup%7CtbChb%7CtbLof%7CtbAtl%7CtbPla%7C&px1=900&sur0=20
   pattern: /immobilier/location/[a-z-]+/\d+A1K
 - name: Generation Immo
   url: https://www.generation-immo.fr/a-louer/1
