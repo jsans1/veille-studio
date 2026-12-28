@@ -2,9 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "Guy Hoquet Paris": 1
- },
+ "fails": {},
  "seen": {
   "AVL Immobilier": [
    "https://www.avl-immobilier.com/fiches/3-32-34_47801002/pantin-appartement-f1-24-m2-750-00-euros-calme-sur-cour.html",
@@ -40,6 +38,7 @@
    "https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/century-21-202_2257_9457",
    "https://www.bienici.com/annonce/location/paris-13e/appartement/1piece/immo-facile-61829203",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/ag752345-568689638",
+   "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/ag752485-562598738",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/immo-facile-56111678",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752345-568690007",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752485-565798016",
@@ -57,6 +56,12 @@
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag752345-568087916",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag754025-563282555",
    "https://www.bienici.com/annonce/location/paris-8e/appartement/1piece/century-21-202_3425_3374"
+  ],
+  "Bienici Paris 20 m² et plus": [
+   "https://www.bienici.com/annonce/location/paris-10e/appartement/1piece/hektor-groupevmh-185712",
+   "https://www.bienici.com/annonce/location/paris-11e/appartement/1piece/ag210198-568601303",
+   "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/immo-facile-61339130",
+   "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/immo-facile-61866162"
   ],
   "CDC Habitat Paris": [],
   "Cabinet Gerloge": [
@@ -378,6 +383,38 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164854A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164903A1KILHAP000"
+  ],
+  "ParuVendu 20 m² et plus": [
+   "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1296721383A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298163934A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298683142A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298771849A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298780802A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298795229A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298803251A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298803300A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298809798A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298855838A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298898943A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298898983A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298959270A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299030377A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299054095A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299073764A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299073784A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299114297A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299153783A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299153899A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299153902A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299153976A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299161740A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299161751A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299161801A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164664A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164725A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164758A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000"
   ],
   "Sabimmo": [
    "https://www.sabimmo.fr/fiches/3-32-34_43278949/villiers-le-bel-t1-piece-43m2.html",
