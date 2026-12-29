@@ -2,8 +2,11 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "Generation Immo": 1
+ },
  "seen": {
+  "21e Arrondissement péniches": [],
   "AVL Immobilier": [
    "https://www.avl-immobilier.com/fiches/3-32-34_47801002/pantin-appartement-f1-24-m2-750-00-euros-calme-sur-cour.html",
    "https://www.avl-immobilier.com/fiches/3-32-34_6546189/paris-19-studio-24m2-887-00-euros-cc-bail-meuble-proche-canal-chauffage-collectif.html",
@@ -54,7 +57,9 @@
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/ag754025-564102236",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/ag754025-566292089",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag752345-567527663",
+   "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag752352-570050537",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/immo-facile-61866162",
+   "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag750135-562198499",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag752345-568087916",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag754025-563282555",
    "https://www.bienici.com/annonce/location/paris-8e/appartement/1piece/century-21-202_3425_3374"
@@ -128,11 +133,13 @@
   ],
   "Guy Hoquet Paris": [
    "https://www.guy-hoquet.com/agence/gentilly/location/appartement-3-pieces-paris-15-e-arrondissement-75015-GT0672-92128",
+   "https://www.guy-hoquet.com/agence/les-lilas/location/appartement-2-pieces-paris-75011-GT0191-11822",
    "https://www.guy-hoquet.com/agence/paris-10-bonne-nouvelle/location/appartement-3-pieces-paris-75010-GT0282-775",
    "https://www.guy-hoquet.com/agence/paris-13-maisonblanche/location/appartement-5-pieces-paris-75014-GT1047-2026JH071",
    "https://www.guy-hoquet.com/agence/paris-14-plaisance-pernety/location/appartement-2-pieces-paris-75015-GT0291-L1153",
    "https://www.guy-hoquet.com/agence/paris-14-plaisance-pernety/location/appartement-5-pieces-paris-75014-GT0291-L1148",
    "https://www.guy-hoquet.com/agence/paris-15-convention/location/appartement-1-pieces-paris-75015-GT1022-4295",
+   "https://www.guy-hoquet.com/agence/paris-15-convention/location/appartement-4-pieces-paris-75015-GT1022-3840",
    "https://www.guy-hoquet.com/agence/paris-20-gambetta-1/location/appartement-2-pieces-paris-75020-GT1029-1423",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-1-pieces-paris-75019-GT0305-M2698",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
@@ -142,6 +149,7 @@
   ],
   "Inli Paris": [
    "https://www.inli.fr/location-appartement-paris-75018/PRV-311353",
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-060737",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-331713"
   ],
   "L'Adresse": [
@@ -223,6 +231,9 @@
   "Laforet Paris 7": [],
   "Laforet Paris 8": [],
   "Laforet Paris 9": [],
+  "Lodgis péniches": [
+   "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA14922-quai-d-austerlitz-peniche-paris-13.mod.html"
+  ],
   "Moriss Immobilier": [
    "https://www.morissimmobilier.com/biens/a-louer-studio-lumineux-de-23-m%c2%b2-au-coeur-de-clichy-2",
    "https://www.morissimmobilier.com/biens/appartement-de-2-pieces-de-18m2",
@@ -350,6 +361,7 @@
    "https://www.orpi.com/annonce-location-stationnement-paris-20-75020-7048ad14-3b43-4386-bdb2-8a8d41864422",
    "https://www.orpi.com/annonce-location-stationnement-paris-7-75007-1191e0fc-59d4-4cf3-a884-5b118b272fbc"
   ],
+  "Paris Attitude péniches": [],
   "Paris-Housing": [
    "https://www.paris-housing.com/fr/locations/studios/140253"
   ],
@@ -360,9 +372,11 @@
   ],
   "ParuVendu": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1296721383A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298795195A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298803164A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298855870A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298898983A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298902443A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298959270A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298959278A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299030377A1KILHAP000",
@@ -424,6 +438,10 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164758A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000"
   ],
+  "River Coach péniches": [
+   "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
+   "https://rivercoach.com/fr/propriete/location+bateau+saint-cloud+peniche-aux-grands-volumes-avec-terrasse-et-cheminee+87727480"
+  ],
   "Sabimmo": [
    "https://www.sabimmo.fr/fiches/3-32-34_43278949/villiers-le-bel-t1-piece-43m2.html",
    "https://www.sabimmo.fr/fiches/3-32-35_61869639/appartement-saint-ouen-sur-seine-2-piece-s-27-07-m2.html",
@@ -448,6 +466,7 @@
    "https://www.agencessaintferdinand.com/property/victor-hugo-etoile"
   ],
   "Sergic": [
+   "https://www.sergic.com/rechercher-un-bien/annonces/location-1-pieces-34-75015-paris-6469",
    "https://www.sergic.com/rechercher-un-bien/annonces/location-2-pieces-40-92170-vanves-6425",
    "https://www.sergic.com/rechercher-un-bien/annonces/location-3-pieces-70-75014-paris-6288",
    "https://www.sergic.com/rechercher-un-bien/annonces/location-4-pieces-67-92170-vanves-6405",
