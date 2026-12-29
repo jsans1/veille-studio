@@ -2,10 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "CDC Habitat Paris": 1,
-  "Ernest et Associes": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -64,6 +61,7 @@
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag750135-562198499",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag752345-568087916",
    "https://www.bienici.com/annonce/location/paris-20e/appartement/1piece/ag754025-563282555",
+   "https://www.bienici.com/annonce/location/paris-2e/appartement/1piece/immo-facile-61913137",
    "https://www.bienici.com/annonce/location/paris-8e/appartement/1piece/century-21-202_3425_3374"
   ],
   "Bienici Paris 20 m² et plus": [
@@ -385,6 +383,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1296721383A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298795195A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298803164A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298855795A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298855813A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298855870A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298898983A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298902443A1KILHAP000",
@@ -422,7 +422,11 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196330A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196374A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196432A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199606A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199609A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199612A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -462,7 +466,10 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196323A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196329A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196330A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199606A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199612A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
