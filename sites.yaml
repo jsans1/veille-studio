@@ -219,7 +219,8 @@ sites:
 - name: David Immo
   url: https://www.davidimmo.com/location/1/0
   paris_only: true
-  pattern: /location/\d+-[^/]+/
+  pattern: /location-[^/]+-\d+\.html
+  exclude: parking|bureau|commerce|cave|box
 - name: Fredelion
   url: https://www.fredelion.com/fr/immobilier/location?anchor=property-list&price-max=900&surface_area-min=20
   paris_only: true
