@@ -2,9 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "Guy Hoquet Paris": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -407,7 +405,14 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164903A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299189849A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299190108A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299190108A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196285A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196323A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196329A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196330A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196374A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196432A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -443,7 +448,11 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164758A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299189849A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299190108A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299190108A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196323A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196329A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196330A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
