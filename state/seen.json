@@ -2,10 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "CDC Habitat Paris": 1,
-  "Ernest et Associes": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -191,7 +188,8 @@
    "https://www.laforet.com/agence-immobiliere/paris14alesia/louer/paris-14/appartement-3-pieces-53070300",
    "https://www.laforet.com/agence-immobiliere/paris14losserand/louer/paris-14/appartement-3-pieces-53035790",
    "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-14/appartement-2-pieces-53069103",
-   "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-14/appartement-2-pieces-53076882"
+   "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-14/appartement-2-pieces-53076882",
+   "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-14/appartement-2-pieces-53084464"
   ],
   "Laforet Paris 15": [
    "https://www.laforet.com/agence-immobiliere/paris15felixfaure/louer/paris-15/appartement-1-piece-52698660",
