@@ -208,3 +208,19 @@ sites:
   url: https://www.manda.fr/location-immobiliere?lieu=Paris%2C+75004%2C+France&max_latitude=48.7727&max_longitude=2.246&min_latitude=48.9342&min_longitude=2.451&move_search=true&type=region&zoom=12&show_rented_flats=false&rent=0-850&area=20-200
   pattern: /flats/location-
   paris_only: true
+- name: Immopolis
+  url: https://www.immopolis.fr/annonces/locations-status/
+  paris_only: true
+- name: Connexion Immobilier
+  url: https://connexion.immo/fr/locations-paris
+  paris_only: true
+  pattern: /propri[^/]*/(location\+)?appartement
+  exclude: vente
+- name: David Immo
+  url: https://www.davidimmo.com/location/1/0
+  paris_only: true
+  pattern: /location/\d+-[^/]+/
+- name: Fredelion
+  url: https://www.fredelion.com/fr/immobilier/location?anchor=property-list&price-max=900&surface_area-min=20
+  paris_only: true
+  pattern: /immobilier/location/[^/]+/[^/]+/

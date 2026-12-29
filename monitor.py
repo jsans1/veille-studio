@@ -94,6 +94,8 @@ def _summarize(text: str) -> str:
         parts.append(f"{sol:g} m² au sol")
     price = re.search(r"(?<![\w.,])(\d{1,2}[ .]?\d{3}|\d{3})(?:[.,]\d{1,2})?\s?(€|euros?\b)", t, re.I)
     if price:
+        if len(price.group(1)) == 3 and re.search(r"(?<!\d)\d{3}[ .]$", t[:price.start()]):
+            parts.append("à vendre")  # « 165 000 € » : seul « 000 € » a été lu
         montant = re.sub(r"\s?(€|euros?)$", " €", price.group(0), flags=re.I)
         # « 857 € + 50 € charges » : on raisonne charges comprises
         ch = re.match(r"[\s|/a-z]{0,12}\+\s*(\d{1,3})(?:[.,]\d+)?\s?€[\s|]*(?:de |par )?charges", t[price.end():], re.I)
@@ -161,6 +163,8 @@ def hors_criteres(url: str, summary: str, paris_only: bool = False):
         return "vente"
     if re.search(r"colocation", chemin, re.I) or "en colocation" in s:
         return "colocation"
+    if "à vendre" in s:
+        return "vente"
     if "déjà loué" in s:
         return "déjà loué"
     if prix and prix < 250 and not LOGEMENT.search(f"{s} {chemin}"):
@@ -319,7 +323,14 @@ class Fetcher:
             for _ in range(4):  # fait charger les listes paresseuses
                 page.mouse.wheel(0, 2500)
                 page.wait_for_timeout(600)
-            return page.content()
+            for essai in range(4):
+                try:
+                    return page.content()
+                except Exception as e:  # noqa: BLE001
+                    # Certains sites se rechargent tout seuls (vérification anti-robots) : on attend la vraie page
+                    if "navigating" not in str(e) or essai == 3:
+                        raise
+                    page.wait_for_timeout(3000)
         finally:
             page.close()
 
