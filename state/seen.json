@@ -2,7 +2,9 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "Guy Hoquet Paris": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -67,7 +69,8 @@
    "https://www.bienici.com/annonce/location/paris-10e/appartement/1piece/hektor-groupevmh-185712",
    "https://www.bienici.com/annonce/location/paris-11e/appartement/1piece/ag210198-568601303",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/immo-facile-61339130",
-   "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/immo-facile-61866162"
+   "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/immo-facile-61866162",
+   "https://www.bienici.com/annonce/location/paris/appartement/1piece/gedeon-34136400"
   ],
   "CDC Habitat Paris": [],
   "Cabinet Gerloge": [
@@ -147,9 +150,12 @@
    "https://www.guy-hoquet.com/agence/paris/location/appartement-2-pieces-paris-75016-GT0298-4926"
   ],
   "Inli Paris": [
+   "https://www.inli.fr/location-appartement-paris-75017/441-1662-3370",
+   "https://www.inli.fr/location-appartement-paris-75018/PRV-252140",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-311353",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-060737",
-   "https://www.inli.fr/location-appartement-paris-75019/PRV-331713"
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-331713",
+   "https://www.inli.fr/location-appartement-paris-75020/PRV-056216"
   ],
   "L'Adresse": [
    "https://www.ladresse.com/annonce/location/appartement/paris-75013/14723595",
