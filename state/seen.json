@@ -3,7 +3,9 @@
   "Agence du Faubourg": 0
  },
  "fails": {
-  "Generation Immo": 1
+  "CDC Habitat Paris": 1,
+  "Ernest et Associes": 1,
+  "Generation Immo": 2
  },
  "seen": {
   "21e Arrondissement péniches": [],
@@ -402,7 +404,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164796A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164854A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299164903A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164903A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299189849A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -436,7 +439,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164664A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164725A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299164758A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299164863A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299189849A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
