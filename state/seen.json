@@ -3,8 +3,7 @@
   "Agence du Faubourg": 0
  },
  "fails": {
-  "CDC Habitat Paris": 1,
-  "Ernest et Associes": 2
+  "Ernest et Associes": 3
  },
  "seen": {
   "21e Arrondissement péniches": [],
@@ -429,7 +428,13 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199606A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199609A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199612A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202665A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202720A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202737A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202799A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202854A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -472,7 +477,9 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299196453A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199606A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199612A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202799A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
