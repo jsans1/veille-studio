@@ -2,7 +2,30 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "CDC Habitat Paris": 1,
+  "Ernest et Associes": 1,
+  "Laforet Paris 1": 1,
+  "Laforet Paris 10": 1,
+  "Laforet Paris 11": 1,
+  "Laforet Paris 12": 1,
+  "Laforet Paris 13": 1,
+  "Laforet Paris 14": 1,
+  "Laforet Paris 15": 1,
+  "Laforet Paris 16": 1,
+  "Laforet Paris 17": 1,
+  "Laforet Paris 18": 1,
+  "Laforet Paris 19": 1,
+  "Laforet Paris 2": 1,
+  "Laforet Paris 20": 1,
+  "Laforet Paris 3": 1,
+  "Laforet Paris 4": 1,
+  "Laforet Paris 5": 1,
+  "Laforet Paris 6": 1,
+  "Laforet Paris 7": 1,
+  "Laforet Paris 8": 1,
+  "Laforet Paris 9": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
