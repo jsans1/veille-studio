@@ -206,5 +206,5 @@ sites:
   bateau: true
 - name: Manda
   url: https://www.manda.fr/location-immobiliere?lieu=Paris%2C+75004%2C+France&max_latitude=48.7727&max_longitude=2.246&min_latitude=48.9342&min_longitude=2.451&move_search=true&type=region&zoom=12&show_rented_flats=false&rent=0-850&area=20-200
-  pattern: /location-immobiliere/[^/?]+
+  pattern: /flats/location-
   paris_only: true
