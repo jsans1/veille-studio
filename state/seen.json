@@ -44,6 +44,7 @@
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/ag752485-562598738",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/immo-facile-56111678",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752345-568690007",
+   "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752345-570223811",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752485-565798016",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag923687-569988806",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/gedeon-34303336",
@@ -55,6 +56,7 @@
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/ag754025-564102236",
    "https://www.bienici.com/annonce/location/paris-18e/appartement/1piece/ag754025-566292089",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag752345-567527663",
+   "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag752345-570223616",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag752352-570050537",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/ag754025-558933707",
    "https://www.bienici.com/annonce/location/paris-19e/appartement/1piece/immo-facile-61866162",
@@ -119,6 +121,37 @@
    "https://www.century21.fr/trouver_logement/detail/17224622648",
    "https://www.century21.fr/trouver_logement/detail/17236424940"
   ],
+  "Connexion Immobilier": [
+   "https://connexion.immo/fr/propri%C3%A9t%C3%A9/appartement+paris-1er+82354278",
+   "https://connexion.immo/fr/propriete/location+appartement+clichy+2pieces-meuble+5798613",
+   "https://connexion.immo/fr/propriete/location+appartement+levallois-perret+3-pieces-balcon+85015372",
+   "https://connexion.immo/fr/propriete/location+appartement+montrouge+deux-pieces-meuble-mairie-de-montrouge+87668159",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-10eme+3-pieces-fb-st-denis+87634521",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-11eme+deux-pieces-voltaire+87571966",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-12eme+studio-au-dernier-etage-avec-ascenseur+6915489",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-15eme+deux-pieces-meuble-convention+87670116",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-15eme+studio-commerce+3695395",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-16eme+studio-passy+87749869",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-17eme+paris-17e-ternes-grand-appartement-familial-de-189-m-4-chambres+87216178",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-17eme+studio+84807427",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-18eme+4-pieces-eugene-carriere+6619761",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-18eme+a-louer-2-pieces-rue-championnet-paris-18+84155557",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-18eme+deux-pieces-jules-joffrin+3695832",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-18eme+duplex-montmartre+83825144",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-18eme+studio-a-louer-montmartre+84808128",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-20eme+deux-pieces-balcon+87430178",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-3eme+1-2-pieces-rue-de-la-corderie+87573061",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-3eme+pied-a-terre-square-du-temple+86889411",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-4eme+beau-studio+7264122",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-4eme+studio-meuble-coeur-marais+6194356",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-9eme+beau-2-3-pieces+3697939",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-9eme+duplex-st-georges-notre-dame-de-lorette+84815666",
+   "https://connexion.immo/fr/propriete/location+appartement+paris-9eme+magnifique-3-pieces-square-montholon+85647977"
+  ],
+  "David Immo": [
+   "https://www.davidimmo.com/location-appartement-1-piece-paris-75017-17480.html",
+   "https://www.davidimmo.com/location-appartement-2-pieces-paris-75016-17473.html"
+  ],
   "ERA": [
    "https://www.eraimmobilier.com/annonces/297178",
    "https://www.eraimmobilier.com/annonces/305146",
@@ -131,6 +164,10 @@
   ],
   "Ernest et Associes": [],
   "Espace Carrez": [],
+  "Fredelion": [
+   "https://www.fredelion.com/fr/immobilier/location/appartement/paris/chambre-meublee-en-colocation-paris-xve-rue-bargue/113019",
+   "https://www.fredelion.com/fr/immobilier/location/appartement/paris/paris-15-convention/119063"
+  ],
   "Generation Immo": [
    "https://www.generation-immo.fr/1661-2-pieces-avec-balcon-et-parking.html"
   ],
@@ -144,11 +181,15 @@
    "https://www.guy-hoquet.com/agence/paris-15-convention/location/appartement-1-pieces-paris-75015-GT1022-4295",
    "https://www.guy-hoquet.com/agence/paris-15-convention/location/appartement-4-pieces-paris-75015-GT1022-3840",
    "https://www.guy-hoquet.com/agence/paris-20-gambetta-1/location/appartement-2-pieces-paris-75020-GT1029-1423",
+   "https://www.guy-hoquet.com/agence/paris-20-menilmontant/location/appartement-4-pieces-paris-75020-GT0763-1459",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-1-pieces-paris-75019-GT0305-M2698",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2692",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-2-pieces-paris-75009-GT0305-M2693",
    "https://www.guy-hoquet.com/agence/paris-9-saint-georges/location/appartement-3-pieces-paris-75009-GT0305-M2694",
    "https://www.guy-hoquet.com/agence/paris/location/appartement-2-pieces-paris-75016-GT0298-4926"
+  ],
+  "Immopolis": [
+   "https://www.immopolis.fr/annonce/87632427-fr"
   ],
   "Inli Paris": [
    "https://www.inli.fr/location-appartement-paris-75012/PRV-217287",
@@ -246,6 +287,9 @@
   "Laforet Paris 9": [],
   "Lodgis péniches": [
    "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA14922-quai-d-austerlitz-peniche-paris-13.mod.html"
+  ],
+  "Manda": [
+   "https://www.manda.fr/flats/location-avenue-victor-hugo-93300-aubervilliers-aubervilliers-meublee-33"
   ],
   "Moriss Immobilier": [
    "https://www.morissimmobilier.com/biens/a-louer-studio-lumineux-de-23-m%c2%b2-au-coeur-de-clichy-2",
@@ -440,7 +484,9 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299202737A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299202799A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299202854A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299215144A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299223536A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -485,7 +531,9 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199612A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299199668A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299202799A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299202867A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299215144A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299223536A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
