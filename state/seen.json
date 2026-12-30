@@ -2,7 +2,11 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "CDC Habitat Paris": 1,
+  "David Immo": 1,
+  "Ernest et Associes": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -204,6 +208,7 @@
    "https://www.inli.fr/location-appartement-paris-75018/PRV-252140",
    "https://www.inli.fr/location-appartement-paris-75018/PRV-311353",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-060737",
+   "https://www.inli.fr/location-appartement-paris-75019/PRV-276320",
    "https://www.inli.fr/location-appartement-paris-75019/PRV-331713",
    "https://www.inli.fr/location-appartement-paris-75020/PRV-056216",
    "https://www.inli.fr/location-appartement-paris-75020/PRV-255966"
