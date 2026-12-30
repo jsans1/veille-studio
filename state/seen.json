@@ -2,12 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "Agences 19": 1,
-  "CDC Habitat Paris": 1,
-  "David Immo": 1,
-  "Ernest et Associes": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -506,7 +501,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299225337A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299225356A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299225467A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299228489A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299228489A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299235338A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -558,7 +554,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299223869A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299225161A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299225337A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299225467A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299225467A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299235338A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
