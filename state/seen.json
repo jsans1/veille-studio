@@ -2,7 +2,12 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "Agences 19": 1,
+  "CDC Habitat Paris": 1,
+  "David Immo": 1,
+  "Ernest et Associes": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -107,6 +112,7 @@
   "Century 21": [
    "https://www.century21.fr/trouver_logement/detail/15045450294",
    "https://www.century21.fr/trouver_logement/detail/17161160887",
+   "https://www.century21.fr/trouver_logement/detail/17171928497",
    "https://www.century21.fr/trouver_logement/detail/17172852380",
    "https://www.century21.fr/trouver_logement/detail/17176067641",
    "https://www.century21.fr/trouver_logement/detail/17191551026",
