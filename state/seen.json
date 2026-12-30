@@ -2,10 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "David Immo": 1,
-  "Ernest et Associes": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -245,6 +242,7 @@
    "https://www.laforet.com/agence-immobiliere/paris15lourmel/louer/paris-15/appartement-2-pieces-18565914",
    "https://www.laforet.com/agence-immobiliere/paris15saintcharles/louer/paris-15/appartement-2-pieces-53075592",
    "https://www.laforet.com/agence-immobiliere/paris15saintcharles/louer/paris-15/appartement-5-pieces-53070402",
+   "https://www.laforet.com/agence-immobiliere/paris15saintcharles/louer/paris-15/appartement-5-pieces-53084301",
    "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-15/appartement-1-piece-53076878",
    "https://www.laforet.com/agence-immobiliere/paris15vaugirard/louer/paris-15/appartement-3-pieces-53043996"
   ],
@@ -276,6 +274,7 @@
   "Laforet Paris 2": [],
   "Laforet Paris 20": [
    "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-20/appartement-2-pieces-53082788",
+   "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-20/appartement-2-pieces-53084482",
    "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-20/appartement-3-pieces-53079074",
    "https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-20/appartement-3-pieces-53079393",
    "https://www.laforet.com/agence-immobiliere/paris20gambetta/louer/paris-20/appartement-1-piece-52806176",
