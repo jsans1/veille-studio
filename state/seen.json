@@ -3,9 +3,8 @@
   "Agence du Faubourg": 0
  },
  "fails": {
-  "CDC Habitat Paris": 1,
-  "David Immo": 1,
-  "Ernest et Associes": 1
+  "Guy Hoquet Paris": 1,
+  "L'Adresse": 1
  },
  "seen": {
   "21e Arrondissement péniches": [],
@@ -26,6 +25,7 @@
    "https://www.auburtin-immo.com/location/1-paris/17-paris-17eme-arrondissement/appartement/t2/11935-2-pieces-33-m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t1/11937-studette-9-40-m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t2/10192-2-pieces-30-m",
+   "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t2/11024-2-pieces-34m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t2/11901-2-pieces-44-m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t2/11924-local-commercial-35-m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t2/11933-deux-pieces-vide-de-39-m-situe-sur-cour-au-calme",
@@ -33,6 +33,7 @@
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/appartement/t3/8750-3-pieces-59-m",
    "https://www.auburtin-immo.com/location/1-paris/18-paris-18eme-arrondissement/parking/t/11220-place-de-parking-rue-marx-domoy",
    "https://www.auburtin-immo.com/location/1-paris/6-paris-6eme-arrondissement/studio/t/11939-grand-studio-25m",
+   "https://www.auburtin-immo.com/location/1-paris/9-paris-9eme-arrondissement/appartement/t4/10204-4-pieces-121-m",
    "https://www.auburtin-immo.com/location/1-paris/appartement/1",
    "https://www.auburtin-immo.com/location/40-pantin/appartement/1",
    "https://www.auburtin-immo.com/location/40-pantin/appartement/t2/11892-2-pieces-19-m"
