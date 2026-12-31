@@ -2,12 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "CDC Habitat Paris": 1,
-  "David Immo": 1,
-  "Ernest et Associes": 1,
-  "Orpi": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -227,6 +222,7 @@
   "Laforet Paris 10": [
    "https://www.laforet.com/agence-immobiliere/paris10saintmartin/louer/paris-10/appartement-1-piece-53063929",
    "https://www.laforet.com/agence-immobiliere/paris10saintmartin/louer/paris-10/appartement-1-piece-53065029",
+   "https://www.laforet.com/agence-immobiliere/paris10saintmartin/louer/paris-10/appartement-3-pieces-17854443",
    "https://www.laforet.com/agence-immobiliere/paris10saintmartin/louer/paris-10/appartement-3-pieces-52682859"
   ],
   "Laforet Paris 11": [
