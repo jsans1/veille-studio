@@ -2,11 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "CDC Habitat Paris": 3,
-  "David Immo": 2,
-  "Ernest et Associes": 2
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
