@@ -2,7 +2,12 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "CDC Habitat Paris": 1,
+  "David Immo": 1,
+  "Ernest et Associes": 1,
+  "Orpi": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -306,7 +311,8 @@
    "https://www.lodgis.com/fr/paris,location-meublee/appartement/LPA14922-quai-d-austerlitz-peniche-paris-13.mod.html"
   ],
   "Manda": [
-   "https://www.manda.fr/flats/location-avenue-victor-hugo-93300-aubervilliers-aubervilliers-meublee-33"
+   "https://www.manda.fr/flats/location-avenue-victor-hugo-93300-aubervilliers-aubervilliers-meublee-33",
+   "https://www.manda.fr/flats/location-rue-des-bateliers-92110-clichy-mairie-de-clichy-meublee-21"
   ],
   "Moriss Immobilier": [
    "https://www.morissimmobilier.com/biens/a-louer-studio-lumineux-de-23-m%c2%b2-au-coeur-de-clichy-2",
@@ -971,7 +977,12 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262346A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262479A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273502A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273530A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273574A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273647A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -1037,7 +1048,11 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262340A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262346A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273530A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273574A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273647A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
