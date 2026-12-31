@@ -3,7 +3,29 @@
   "Agence du Faubourg": 0
  },
  "fails": {
-  "Guy Hoquet Paris": 2
+  "CDC Habitat Paris": 1,
+  "David Immo": 1,
+  "Ernest et Associes": 1,
+  "Laforet Paris 1": 1,
+  "Laforet Paris 10": 1,
+  "Laforet Paris 11": 1,
+  "Laforet Paris 12": 1,
+  "Laforet Paris 13": 1,
+  "Laforet Paris 14": 1,
+  "Laforet Paris 15": 1,
+  "Laforet Paris 16": 1,
+  "Laforet Paris 17": 1,
+  "Laforet Paris 18": 1,
+  "Laforet Paris 19": 1,
+  "Laforet Paris 2": 1,
+  "Laforet Paris 20": 1,
+  "Laforet Paris 3": 1,
+  "Laforet Paris 4": 1,
+  "Laforet Paris 5": 1,
+  "Laforet Paris 6": 1,
+  "Laforet Paris 7": 1,
+  "Laforet Paris 8": 1,
+  "Laforet Paris 9": 1
  },
  "seen": {
   "21e Arrondissement péniches": [],
@@ -972,7 +994,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262340A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262346A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262479A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -1037,7 +1060,8 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262328A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262340A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299262346A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299262499A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299268278A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
