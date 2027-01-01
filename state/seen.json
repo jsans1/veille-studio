@@ -2,7 +2,12 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "CDC Habitat Paris": 1,
+  "David Immo": 1,
+  "Ernest et Associes": 1,
+  "Guy Hoquet Paris": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -910,6 +915,7 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1296721383A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1296877073A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298507596A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1298626922A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298795195A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298803164A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1298855795A1KILHAP000",
