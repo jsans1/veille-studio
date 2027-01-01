@@ -2,11 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "CDC Habitat Paris": 1,
-  "David Immo": 1,
-  "Ernest et Associes": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -998,7 +994,12 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273530A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273574A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273647A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300004A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300005A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300163A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300192A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300267A1KILHAP000"
   ],
   "ParuVendu 20 m² et plus": [
    "https://www.paruvendu.fr/immobilier/location/appartement/1281153619A1KILHAP000",
@@ -1068,7 +1069,10 @@
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273530A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273574A1KILHAP000",
    "https://www.paruvendu.fr/immobilier/location/appartement/1299273647A1KILHAP000",
-   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000"
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299273708A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300004A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300005A1KILHAP000",
+   "https://www.paruvendu.fr/immobilier/location/appartement/1299300163A1KILHAP000"
   ],
   "River Coach péniches": [
    "https://rivercoach.com/fr/propriete/location+bateau+asnieres-sur-seine+a-louer-a-asnieres-sur-seine-habitation-sur-l-eau-avec-deux-chambres-et-terrasse-de-20-m-+87573122",
