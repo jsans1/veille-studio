@@ -2,7 +2,10 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {},
+ "fails": {
+  "David Immo": 1,
+  "Ernest et Associes": 1
+ },
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
@@ -47,6 +50,7 @@
    "https://www.bienici.com/annonce/location/paris-14e/appartement/1piece/immo-facile-61916889",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/ag752345-568689638",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/ag752485-562598738",
+   "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/hektor-axihome-478",
    "https://www.bienici.com/annonce/location/paris-15e/appartement/1piece/immo-facile-56111678",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752345-568690007",
    "https://www.bienici.com/annonce/location/paris-16e/appartement/1piece/ag752345-570223811",
