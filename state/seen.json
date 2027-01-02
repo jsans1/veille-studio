@@ -2,10 +2,7 @@
  "counts": {
   "Agence du Faubourg": 0
  },
- "fails": {
-  "Agences 19": 1,
-  "Guy Hoquet Paris": 1
- },
+ "fails": {},
  "seen": {
   "21e Arrondissement péniches": [],
   "AVL Immobilier": [
